@@ -32,7 +32,7 @@
       "media_dias": 68.0,
       "maior_tempo": 214,
       "urgentes": 0,
-      "minutar": 2,
+      "minutar": 3,
       "julgados": 109,
       "percentual_julgados": 49.4,
       "arquivados": 114,
@@ -48,7 +48,7 @@
       "juiz": "Dr. Rubem Filho",
       "distribuidor": "Danielle Cerqueira Castro",
       "quantidade": 49,
-      "media_dias": 56.7,
+      "media_dias": 56.8,
       "maior_tempo": 144,
       "urgentes": 0,
       "minutar": 6,
@@ -180,6 +180,11 @@
     },
     {
       "gabinete": "Gab. JA 2",
+      "tarefa_atual": "Minutar ato",
+      "quantidade": 3
+    },
+    {
+      "gabinete": "Gab. JA 2",
       "tarefa_atual": "Revisar ato",
       "quantidade": 3
     },
@@ -191,11 +196,6 @@
     {
       "gabinete": "Gab. JA 2",
       "tarefa_atual": "Analisar determinação; Petições não lidas; Petições não lidas",
-      "quantidade": 2
-    },
-    {
-      "gabinete": "Gab. JA 2",
-      "tarefa_atual": "Minutar ato",
       "quantidade": 2
     },
     {
@@ -226,11 +226,6 @@
     {
       "gabinete": "Gab. JA 2",
       "tarefa_atual": "Petições não lidas; Realizar triagem ordinários",
-      "quantidade": 1
-    },
-    {
-      "gabinete": "Gab. JA 2",
-      "tarefa_atual": "Realizar triagem ordinários",
       "quantidade": 1
     },
     {
@@ -513,6 +508,20 @@
   ],
   "minutar_processos": [
     {
+      "processo": "0600080-26.2026.6.10.0030",
+      "gabinete": "Gab. JA 2",
+      "classe": "CumSen",
+      "tarefa_atual": "Minutar ato",
+      "autuacao": "16/09/2026",
+      "desde": "28/11/2026",
+      "dias_tramitando": 73,
+      "julgado": true,
+      "data_julgamento": "29/09/2026",
+      "teor": "Julgado procedente o pedido em 29/09/2026",
+      "segredo_justica": "NÃO",
+      "responsavel_processo": ""
+    },
+    {
       "processo": "0601815-87.2026.6.10.0000",
       "gabinete": "Gab. JA 3",
       "classe": "RepEsp",
@@ -733,8 +742,8 @@
         "total_acervo": 79,
         "contagens": {
           "TRIAGEM_URGENTE": 0,
-          "TRIAGEM_ORDINARIA": 2,
-          "MINUTAR_ATO": 2,
+          "TRIAGEM_ORDINARIA": 1,
+          "MINUTAR_ATO": 3,
           "ASSINAR_ATO": 6,
           "LANCAR_MOVIMENTACAO": 0
         }
@@ -754,8 +763,8 @@
     ],
     "totais": {
       "TRIAGEM_URGENTE": 0,
-      "TRIAGEM_ORDINARIA": 11,
-      "MINUTAR_ATO": 12,
+      "TRIAGEM_ORDINARIA": 10,
+      "MINUTAR_ATO": 13,
       "ASSINAR_ATO": 12,
       "LANCAR_MOVIMENTACAO": 2
     },
@@ -835,20 +844,6 @@
         "responsavel_processo": ""
       },
       {
-        "processo": "0600080-26.2026.6.10.0030",
-        "gabinete": "Gab. JA 2",
-        "classe": "CumSen",
-        "tarefa_atual": "Realizar triagem ordinários",
-        "autuacao": "16/09/2026",
-        "desde": "26/11/2026",
-        "dias_tramitando": 73,
-        "julgado": true,
-        "data_julgamento": "29/09/2026",
-        "teor": "Julgado procedente o pedido em 29/09/2026",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
         "processo": "0601729-19.2026.6.10.0000",
         "gabinete": "Gab. JA 1",
         "classe": "CumSen",
@@ -920,6 +915,20 @@
       }
     ],
     "MINUTAR_ATO": [
+      {
+        "processo": "0600080-26.2026.6.10.0030",
+        "gabinete": "Gab. JA 2",
+        "classe": "CumSen",
+        "tarefa_atual": "Minutar ato",
+        "autuacao": "16/09/2026",
+        "desde": "28/11/2026",
+        "dias_tramitando": 73,
+        "julgado": true,
+        "data_julgamento": "29/09/2026",
+        "teor": "Julgado procedente o pedido em 29/09/2026",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      },
       {
         "processo": "0601815-87.2026.6.10.0000",
         "gabinete": "Gab. JA 3",
@@ -1346,6 +1355,16 @@
         "total": 32
       },
       {
+        "codigo": "minutar-ato",
+        "tarefa": "Minutar ato",
+        "contagens": {
+          "Gabinete Juiz Auxiliar 1": 4,
+          "Gabinete Juiz Auxiliar 2": 3,
+          "Gabinete Juiz Auxiliar 3": 6
+        },
+        "total": 13
+      },
+      {
         "codigo": "assinar-ato",
         "tarefa": "Assinar ato",
         "contagens": {
@@ -1356,24 +1375,14 @@
         "total": 12
       },
       {
-        "codigo": "minutar-ato",
-        "tarefa": "Minutar ato",
-        "contagens": {
-          "Gabinete Juiz Auxiliar 1": 4,
-          "Gabinete Juiz Auxiliar 2": 2,
-          "Gabinete Juiz Auxiliar 3": 6
-        },
-        "total": 12
-      },
-      {
         "codigo": "realizar-triagem-ordinarios",
         "tarefa": "Realizar triagem ordinários",
         "contagens": {
           "Gabinete Juiz Auxiliar 1": 8,
-          "Gabinete Juiz Auxiliar 2": 1,
+          "Gabinete Juiz Auxiliar 2": 0,
           "Gabinete Juiz Auxiliar 3": 0
         },
-        "total": 9
+        "total": 8
       },
       {
         "codigo": "revisar-relatorio-voto-e-ementa",
@@ -3175,7 +3184,7 @@
         "tarefa_atual": "Aguardando julgamento do recurso interno",
         "autuacao": "04/10/2026",
         "desde": "26/11/2026",
-        "dias_tramitando": 54,
+        "dias_tramitando": 55,
         "julgado": true,
         "data_julgamento": "22/11/2026",
         "teor": "Julgado improcedente o pedido em 22/11/2026",
@@ -3197,176 +3206,6 @@
         "responsavel_processo": ""
       }
     ],
-    "assinar-ato": [
-      {
-        "processo": "0600968-85.2026.6.10.0000",
-        "gabinete": "Gab. JA 2",
-        "classe": "CumSen",
-        "tarefa_atual": "Assinar ato",
-        "autuacao": "22/08/2026",
-        "desde": "28/11/2026",
-        "dias_tramitando": 98,
-        "julgado": true,
-        "data_julgamento": "09/09/2026",
-        "teor": "Julgado procedente em parte do pedido em 09/09/2026",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0601016-44.2026.6.10.0000",
-        "gabinete": "Gab. JA 2",
-        "classe": "CumSen",
-        "tarefa_atual": "Assinar ato",
-        "autuacao": "27/08/2026",
-        "desde": "28/11/2026",
-        "dias_tramitando": 92,
-        "julgado": true,
-        "data_julgamento": "14/10/2026",
-        "teor": "Julgado procedente em parte do pedido em 14/10/2026",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0601040-72.2026.6.10.0000",
-        "gabinete": "Gab. JA 1",
-        "classe": "Rp",
-        "tarefa_atual": "Assinar ato",
-        "autuacao": "29/08/2026",
-        "desde": "25/11/2026",
-        "dias_tramitando": 90,
-        "julgado": true,
-        "data_julgamento": "23/10/2026",
-        "teor": "Julgado improcedente o pedido em 23/10/2026",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0601235-57.2026.6.10.0000",
-        "gabinete": "Gab. JA 2",
-        "classe": "CumSen",
-        "tarefa_atual": "Assinar ato",
-        "autuacao": "11/09/2026",
-        "desde": "28/11/2026",
-        "dias_tramitando": 77,
-        "julgado": true,
-        "data_julgamento": "21/10/2026",
-        "teor": "Julgado procedente o pedido em 21/10/2026",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0601771-68.2026.6.10.0000",
-        "gabinete": "Gab. JA 2",
-        "classe": "CumSen",
-        "tarefa_atual": "Assinar ato",
-        "autuacao": "21/09/2026",
-        "desde": "28/11/2026",
-        "dias_tramitando": 67,
-        "julgado": true,
-        "data_julgamento": "06/11/2026",
-        "teor": "Julgado procedente o pedido em 06/11/2026",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0601851-32.2026.6.10.0000",
-        "gabinete": "Gab. JA 2",
-        "classe": "Rp",
-        "tarefa_atual": "Assinar ato",
-        "autuacao": "29/09/2026",
-        "desde": "28/11/2026",
-        "dias_tramitando": 60,
-        "julgado": false,
-        "data_julgamento": "",
-        "teor": "",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0601890-29.2026.6.10.0000",
-        "gabinete": "Gab. JA 1",
-        "classe": "CumSen",
-        "tarefa_atual": "Assinar ato",
-        "autuacao": "01/10/2026",
-        "desde": "25/11/2026",
-        "dias_tramitando": 57,
-        "julgado": true,
-        "data_julgamento": "12/10/2026",
-        "teor": "Julgado procedente em parte do pedido em 12/10/2026",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0600042-38.2026.6.10.0022",
-        "gabinete": "Gab. JA 1",
-        "classe": "NIP",
-        "tarefa_atual": "Assinar ato",
-        "autuacao": "24/11/2026",
-        "desde": "25/11/2026",
-        "dias_tramitando": 4,
-        "julgado": false,
-        "data_julgamento": "",
-        "teor": "",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0600076-70.2026.6.10.0003",
-        "gabinete": "Gab. JA 2",
-        "classe": "NIP",
-        "tarefa_atual": "Assinar ato",
-        "autuacao": "25/11/2026",
-        "desde": "28/11/2026",
-        "dias_tramitando": 3,
-        "julgado": false,
-        "data_julgamento": "",
-        "teor": "",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0600047-17.2026.6.10.0101",
-        "gabinete": "Gab. JA 3",
-        "classe": "NIP",
-        "tarefa_atual": "Assinar ato",
-        "autuacao": "25/11/2026",
-        "desde": "28/11/2026",
-        "dias_tramitando": 2,
-        "julgado": false,
-        "data_julgamento": "",
-        "teor": "",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0600100-07.2026.6.10.0001",
-        "gabinete": "Gab. JA 3",
-        "classe": "NIP",
-        "tarefa_atual": "Assinar ato",
-        "autuacao": "25/11/2026",
-        "desde": "28/11/2026",
-        "dias_tramitando": 2,
-        "julgado": false,
-        "data_julgamento": "",
-        "teor": "",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0600123-50.2026.6.10.0001",
-        "gabinete": "Gab. JA 3",
-        "classe": "NIP",
-        "tarefa_atual": "Assinar ato",
-        "autuacao": "25/11/2026",
-        "desde": "28/11/2026",
-        "dias_tramitando": 2,
-        "julgado": false,
-        "data_julgamento": "",
-        "teor": "",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      }
-    ],
     "minutar-ato": [
       {
         "processo": "0600982-69.2026.6.10.0000",
@@ -3379,6 +3218,20 @@
         "julgado": true,
         "data_julgamento": "09/09/2026",
         "teor": "Julgado procedente em parte do pedido em 09/09/2026",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      },
+      {
+        "processo": "0600080-26.2026.6.10.0030",
+        "gabinete": "Gab. JA 2",
+        "classe": "CumSen",
+        "tarefa_atual": "Minutar ato",
+        "autuacao": "16/09/2026",
+        "desde": "28/11/2026",
+        "dias_tramitando": 73,
+        "julgado": true,
+        "data_julgamento": "29/09/2026",
+        "teor": "Julgado procedente o pedido em 29/09/2026",
         "segredo_justica": "NÃO",
         "responsavel_processo": ""
       },
@@ -3607,6 +3460,176 @@
         "responsavel_processo": ""
       }
     ],
+    "assinar-ato": [
+      {
+        "processo": "0600968-85.2026.6.10.0000",
+        "gabinete": "Gab. JA 2",
+        "classe": "CumSen",
+        "tarefa_atual": "Assinar ato",
+        "autuacao": "22/08/2026",
+        "desde": "28/11/2026",
+        "dias_tramitando": 98,
+        "julgado": true,
+        "data_julgamento": "09/09/2026",
+        "teor": "Julgado procedente em parte do pedido em 09/09/2026",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      },
+      {
+        "processo": "0601016-44.2026.6.10.0000",
+        "gabinete": "Gab. JA 2",
+        "classe": "CumSen",
+        "tarefa_atual": "Assinar ato",
+        "autuacao": "27/08/2026",
+        "desde": "28/11/2026",
+        "dias_tramitando": 92,
+        "julgado": true,
+        "data_julgamento": "14/10/2026",
+        "teor": "Julgado procedente em parte do pedido em 14/10/2026",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      },
+      {
+        "processo": "0601040-72.2026.6.10.0000",
+        "gabinete": "Gab. JA 1",
+        "classe": "Rp",
+        "tarefa_atual": "Assinar ato",
+        "autuacao": "29/08/2026",
+        "desde": "25/11/2026",
+        "dias_tramitando": 90,
+        "julgado": true,
+        "data_julgamento": "23/10/2026",
+        "teor": "Julgado improcedente o pedido em 23/10/2026",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      },
+      {
+        "processo": "0601235-57.2026.6.10.0000",
+        "gabinete": "Gab. JA 2",
+        "classe": "CumSen",
+        "tarefa_atual": "Assinar ato",
+        "autuacao": "11/09/2026",
+        "desde": "28/11/2026",
+        "dias_tramitando": 77,
+        "julgado": true,
+        "data_julgamento": "21/10/2026",
+        "teor": "Julgado procedente o pedido em 21/10/2026",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      },
+      {
+        "processo": "0601771-68.2026.6.10.0000",
+        "gabinete": "Gab. JA 2",
+        "classe": "CumSen",
+        "tarefa_atual": "Assinar ato",
+        "autuacao": "21/09/2026",
+        "desde": "28/11/2026",
+        "dias_tramitando": 67,
+        "julgado": true,
+        "data_julgamento": "06/11/2026",
+        "teor": "Julgado procedente o pedido em 06/11/2026",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      },
+      {
+        "processo": "0601851-32.2026.6.10.0000",
+        "gabinete": "Gab. JA 2",
+        "classe": "Rp",
+        "tarefa_atual": "Assinar ato",
+        "autuacao": "29/09/2026",
+        "desde": "28/11/2026",
+        "dias_tramitando": 60,
+        "julgado": false,
+        "data_julgamento": "",
+        "teor": "",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      },
+      {
+        "processo": "0601890-29.2026.6.10.0000",
+        "gabinete": "Gab. JA 1",
+        "classe": "CumSen",
+        "tarefa_atual": "Assinar ato",
+        "autuacao": "01/10/2026",
+        "desde": "25/11/2026",
+        "dias_tramitando": 57,
+        "julgado": true,
+        "data_julgamento": "12/10/2026",
+        "teor": "Julgado procedente em parte do pedido em 12/10/2026",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      },
+      {
+        "processo": "0600042-38.2026.6.10.0022",
+        "gabinete": "Gab. JA 1",
+        "classe": "NIP",
+        "tarefa_atual": "Assinar ato",
+        "autuacao": "24/11/2026",
+        "desde": "25/11/2026",
+        "dias_tramitando": 4,
+        "julgado": false,
+        "data_julgamento": "",
+        "teor": "",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      },
+      {
+        "processo": "0600076-70.2026.6.10.0003",
+        "gabinete": "Gab. JA 2",
+        "classe": "NIP",
+        "tarefa_atual": "Assinar ato",
+        "autuacao": "25/11/2026",
+        "desde": "28/11/2026",
+        "dias_tramitando": 3,
+        "julgado": false,
+        "data_julgamento": "",
+        "teor": "",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      },
+      {
+        "processo": "0600047-17.2026.6.10.0101",
+        "gabinete": "Gab. JA 3",
+        "classe": "NIP",
+        "tarefa_atual": "Assinar ato",
+        "autuacao": "25/11/2026",
+        "desde": "28/11/2026",
+        "dias_tramitando": 2,
+        "julgado": false,
+        "data_julgamento": "",
+        "teor": "",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      },
+      {
+        "processo": "0600100-07.2026.6.10.0001",
+        "gabinete": "Gab. JA 3",
+        "classe": "NIP",
+        "tarefa_atual": "Assinar ato",
+        "autuacao": "25/11/2026",
+        "desde": "28/11/2026",
+        "dias_tramitando": 2,
+        "julgado": false,
+        "data_julgamento": "",
+        "teor": "",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      },
+      {
+        "processo": "0600123-50.2026.6.10.0001",
+        "gabinete": "Gab. JA 3",
+        "classe": "NIP",
+        "tarefa_atual": "Assinar ato",
+        "autuacao": "25/11/2026",
+        "desde": "28/11/2026",
+        "dias_tramitando": 2,
+        "julgado": false,
+        "data_julgamento": "",
+        "teor": "",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      }
+    ],
     "realizar-triagem-ordinarios": [
       {
         "processo": "0600157-28.2026.6.10.0000",
@@ -3647,20 +3670,6 @@
         "julgado": true,
         "data_julgamento": "12/09/2026",
         "teor": "Julgado procedente em parte do pedido em 12/09/2026",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0600080-26.2026.6.10.0030",
-        "gabinete": "Gab. JA 2",
-        "classe": "CumSen",
-        "tarefa_atual": "Realizar triagem ordinários",
-        "autuacao": "16/09/2026",
-        "desde": "26/11/2026",
-        "dias_tramitando": 73,
-        "julgado": true,
-        "data_julgamento": "29/09/2026",
-        "teor": "Julgado procedente o pedido em 29/09/2026",
         "segredo_justica": "NÃO",
         "responsavel_processo": ""
       },
@@ -6016,9 +6025,9 @@
         "processo": "0600080-26.2026.6.10.0030",
         "gabinete": "Gab. JA 2",
         "classe": "CumSen",
-        "tarefa_atual": "Realizar triagem ordinários",
+        "tarefa_atual": "Minutar ato",
         "autuacao": "16/09/2026",
-        "desde": "26/11/2026",
+        "desde": "28/11/2026",
         "dias_tramitando": 73,
         "julgado": true,
         "data_julgamento": "29/09/2026",
@@ -7295,7 +7304,7 @@
         "tarefa_atual": "Aguardando julgamento do recurso interno",
         "autuacao": "04/10/2026",
         "desde": "26/11/2026",
-        "dias_tramitando": 54,
+        "dias_tramitando": 55,
         "julgado": true,
         "data_julgamento": "22/11/2026",
         "teor": "Julgado improcedente o pedido em 22/11/2026",
@@ -7587,7 +7596,7 @@
       "classe": "Rp",
       "teor": "Julgado improcedente o pedido em 22/11/2026",
       "data_julgamento": "22/11/2026",
-      "dias_tramitando": 54
+      "dias_tramitando": 55
     },
     {
       "processo": "0601994-21.2026.6.10.0000",
@@ -10074,9 +10083,9 @@
       "processo": "0600080-26.2026.6.10.0030",
       "gabinete": "Gab. JA 2",
       "classe": "CumSen",
-      "tarefa_atual": "Realizar triagem ordinários",
+      "tarefa_atual": "Minutar ato",
       "autuacao": "16/09/2026",
-      "desde": "26/11/2026",
+      "desde": "28/11/2026",
       "dias_tramitando": 73,
       "julgado": true,
       "data_julgamento": "29/09/2026",
@@ -11183,7 +11192,7 @@
       "tarefa_atual": "Aguardando julgamento do recurso interno",
       "autuacao": "04/10/2026",
       "desde": "26/11/2026",
-      "dias_tramitando": 54,
+      "dias_tramitando": 55,
       "julgado": true,
       "data_julgamento": "22/11/2026",
       "teor": "Julgado improcedente o pedido em 22/11/2026",
@@ -23272,9 +23281,9 @@
       "processo": "0600080-26.2026.6.10.0030",
       "gabinete": "Gab. JA 2",
       "classe": "CumSen",
-      "tarefa_atual": "Realizar triagem ordinários",
+      "tarefa_atual": "Minutar ato",
       "autuacao": "16/09/2026",
-      "desde": "26/11/2026",
+      "desde": "28/11/2026",
       "dias_tramitando": 73,
       "julgado": true,
       "data_julgamento": "29/09/2026",
@@ -24381,7 +24390,7 @@
       "tarefa_atual": "Aguardando julgamento do recurso interno",
       "autuacao": "04/10/2026",
       "desde": "26/11/2026",
-      "dias_tramitando": 54,
+      "dias_tramitando": 55,
       "julgado": true,
       "data_julgamento": "22/11/2026",
       "teor": "Julgado improcedente o pedido em 22/11/2026",
@@ -34096,9 +34105,9 @@
       "processo": "0600080-26.2026.6.10.0030",
       "gabinete": "Gab. JA 2",
       "classe": "CumSen",
-      "tarefa_atual": "Realizar triagem ordinários",
+      "tarefa_atual": "Minutar ato",
       "autuacao": "16/09/2026",
-      "desde": "26/11/2026",
+      "desde": "28/11/2026",
       "dias_tramitando": 73,
       "julgado": true,
       "data_julgamento": "29/09/2026",
@@ -34673,7 +34682,7 @@
       "tarefa_atual": "Aguardando julgamento do recurso interno",
       "autuacao": "04/10/2026",
       "desde": "26/11/2026",
-      "dias_tramitando": 54,
+      "dias_tramitando": 55,
       "julgado": true,
       "data_julgamento": "22/11/2026",
       "teor": "Julgado improcedente o pedido em 22/11/2026",
@@ -34811,8 +34820,8 @@
     ]
   },
   "sigilosos_processos": [],
-  "publicado_em": "28/11/2026 15:09",
+  "publicado_em": "28/11/2026 15:10",
   "arquivo_origem": "processos_tramitando_atual.xlsx",
   "consulta_publica": true,
-  "hash_publicacao": "fa360e1aef5579bd4edaba8701d2b5d65907364497c58b8a35de25df8f34ba8e"
+  "hash_publicacao": "d1aab818c6661271380198b4bb2faea5393194e609c15f5b758227dd0ba1beeb"
 }
