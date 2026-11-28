@@ -13,7 +13,7 @@
       "media_dias": 69.2,
       "maior_tempo": 234,
       "urgentes": 0,
-      "minutar": 2,
+      "minutar": 1,
       "julgados": 116,
       "percentual_julgados": 58.9,
       "arquivados": 115,
@@ -135,6 +135,11 @@
     },
     {
       "gabinete": "Gab. JA 1",
+      "tarefa_atual": "Assinar ato; Petições não lidas",
+      "quantidade": 1
+    },
+    {
+      "gabinete": "Gab. JA 1",
       "tarefa_atual": "Informar data de trânsito em julgado; Petições não lidas",
       "quantidade": 1
     },
@@ -146,11 +151,6 @@
     {
       "gabinete": "Gab. JA 1",
       "tarefa_atual": "Minutar ato",
-      "quantidade": 1
-    },
-    {
-      "gabinete": "Gab. JA 1",
-      "tarefa_atual": "Minutar ato; Petições não lidas",
       "quantidade": 1
     },
     {
@@ -486,31 +486,12 @@
   ],
   "minutar_cja1": [
     {
-      "processo": "0601146-34.2026.6.10.0000",
-      "classe": "CumSen",
-      "dias_tramitando": 79
-    },
-    {
       "processo": "0600104-13.2026.6.10.0076",
       "classe": "NIP",
       "dias_tramitando": 3
     }
   ],
   "minutar_processos": [
-    {
-      "processo": "0601146-34.2026.6.10.0000",
-      "gabinete": "Gab. JA 1",
-      "classe": "CumSen",
-      "tarefa_atual": "Minutar ato; Petições não lidas",
-      "autuacao": "10/09/2026",
-      "desde": "10/09/2026",
-      "dias_tramitando": 79,
-      "julgado": true,
-      "data_julgamento": "14/09/2026",
-      "teor": "Julgado procedente o pedido em 14/09/2026",
-      "segredo_justica": "NÃO",
-      "responsavel_processo": ""
-    },
     {
       "processo": "0601815-87.2026.6.10.0000",
       "gabinete": "Gab. JA 3",
@@ -651,8 +632,8 @@
         "contagens": {
           "TRIAGEM_URGENTE": 0,
           "TRIAGEM_ORDINARIA": 5,
-          "MINUTAR_ATO": 2,
-          "ASSINAR_ATO": 7,
+          "MINUTAR_ATO": 1,
+          "ASSINAR_ATO": 8,
           "LANCAR_MOVIMENTACAO": 0
         }
       },
@@ -684,8 +665,8 @@
     "totais": {
       "TRIAGEM_URGENTE": 0,
       "TRIAGEM_ORDINARIA": 5,
-      "MINUTAR_ATO": 8,
-      "ASSINAR_ATO": 20,
+      "MINUTAR_ATO": 7,
+      "ASSINAR_ATO": 21,
       "LANCAR_MOVIMENTACAO": 2
     },
     "total_acervo": 210
@@ -765,20 +746,6 @@
       }
     ],
     "MINUTAR_ATO": [
-      {
-        "processo": "0601146-34.2026.6.10.0000",
-        "gabinete": "Gab. JA 1",
-        "classe": "CumSen",
-        "tarefa_atual": "Minutar ato; Petições não lidas",
-        "autuacao": "10/09/2026",
-        "desde": "10/09/2026",
-        "dias_tramitando": 79,
-        "julgado": true,
-        "data_julgamento": "14/09/2026",
-        "teor": "Julgado procedente o pedido em 14/09/2026",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
       {
         "processo": "0601815-87.2026.6.10.0000",
         "gabinete": "Gab. JA 3",
@@ -918,6 +885,20 @@
         "julgado": true,
         "data_julgamento": "23/10/2026",
         "teor": "Julgado improcedente o pedido em 23/10/2026",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      },
+      {
+        "processo": "0601146-34.2026.6.10.0000",
+        "gabinete": "Gab. JA 1",
+        "classe": "CumSen",
+        "tarefa_atual": "Assinar ato; Petições não lidas",
+        "autuacao": "10/09/2026",
+        "desde": "10/09/2026",
+        "dias_tramitando": 79,
+        "julgado": true,
+        "data_julgamento": "14/09/2026",
+        "teor": "Julgado procedente o pedido em 14/09/2026",
         "segredo_justica": "NÃO",
         "responsavel_processo": ""
       },
@@ -1517,6 +1498,16 @@
         "total": 1
       },
       {
+        "codigo": "assinar-ato-peticoes-nao-lidas",
+        "tarefa": "Assinar ato; Petições não lidas",
+        "contagens": {
+          "Gabinete Juiz Auxiliar 1": 1,
+          "Gabinete Juiz Auxiliar 2": 0,
+          "Gabinete Juiz Auxiliar 3": 0
+        },
+        "total": 1
+      },
+      {
         "codigo": "informar-data-de-transito-em-julgado-peticoes-nao-lidas",
         "tarefa": "Informar data de trânsito em julgado; Petições não lidas",
         "contagens": {
@@ -1529,16 +1520,6 @@
       {
         "codigo": "minutar-relatorio-voto-e-ementa",
         "tarefa": "Minutar Relatório, Voto e Ementa",
-        "contagens": {
-          "Gabinete Juiz Auxiliar 1": 1,
-          "Gabinete Juiz Auxiliar 2": 0,
-          "Gabinete Juiz Auxiliar 3": 0
-        },
-        "total": 1
-      },
-      {
-        "codigo": "minutar-ato-peticoes-nao-lidas",
-        "tarefa": "Minutar ato; Petições não lidas",
         "contagens": {
           "Gabinete Juiz Auxiliar 1": 1,
           "Gabinete Juiz Auxiliar 2": 0,
@@ -4508,6 +4489,22 @@
         "responsavel_processo": ""
       }
     ],
+    "assinar-ato-peticoes-nao-lidas": [
+      {
+        "processo": "0601146-34.2026.6.10.0000",
+        "gabinete": "Gab. JA 1",
+        "classe": "CumSen",
+        "tarefa_atual": "Assinar ato; Petições não lidas",
+        "autuacao": "10/09/2026",
+        "desde": "10/09/2026",
+        "dias_tramitando": 79,
+        "julgado": true,
+        "data_julgamento": "14/09/2026",
+        "teor": "Julgado procedente o pedido em 14/09/2026",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      }
+    ],
     "informar-data-de-transito-em-julgado-peticoes-nao-lidas": [
       {
         "processo": "0601110-89.2026.6.10.0000",
@@ -4536,22 +4533,6 @@
         "julgado": false,
         "data_julgamento": "",
         "teor": "",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      }
-    ],
-    "minutar-ato-peticoes-nao-lidas": [
-      {
-        "processo": "0601146-34.2026.6.10.0000",
-        "gabinete": "Gab. JA 1",
-        "classe": "CumSen",
-        "tarefa_atual": "Minutar ato; Petições não lidas",
-        "autuacao": "10/09/2026",
-        "desde": "10/09/2026",
-        "dias_tramitando": 79,
-        "julgado": true,
-        "data_julgamento": "14/09/2026",
-        "teor": "Julgado procedente o pedido em 14/09/2026",
         "segredo_justica": "NÃO",
         "responsavel_processo": ""
       }
@@ -4843,7 +4824,7 @@
         "processo": "0601146-34.2026.6.10.0000",
         "gabinete": "Gab. JA 1",
         "classe": "CumSen",
-        "tarefa_atual": "Minutar ato; Petições não lidas",
+        "tarefa_atual": "Assinar ato; Petições não lidas",
         "autuacao": "10/09/2026",
         "desde": "10/09/2026",
         "dias_tramitando": 79,
@@ -9855,7 +9836,7 @@
       "processo": "0601146-34.2026.6.10.0000",
       "gabinete": "Gab. JA 1",
       "classe": "CumSen",
-      "tarefa_atual": "Minutar ato; Petições não lidas",
+      "tarefa_atual": "Assinar ato; Petições não lidas",
       "autuacao": "10/09/2026",
       "desde": "10/09/2026",
       "dias_tramitando": 79,
@@ -23053,7 +23034,7 @@
       "processo": "0601146-34.2026.6.10.0000",
       "gabinete": "Gab. JA 1",
       "classe": "CumSen",
-      "tarefa_atual": "Minutar ato; Petições não lidas",
+      "tarefa_atual": "Assinar ato; Petições não lidas",
       "autuacao": "10/09/2026",
       "desde": "10/09/2026",
       "dias_tramitando": 79,
@@ -33891,7 +33872,7 @@
       "processo": "0601146-34.2026.6.10.0000",
       "gabinete": "Gab. JA 1",
       "classe": "CumSen",
-      "tarefa_atual": "Minutar ato; Petições não lidas",
+      "tarefa_atual": "Assinar ato; Petições não lidas",
       "autuacao": "10/09/2026",
       "desde": "10/09/2026",
       "dias_tramitando": 79,
@@ -34760,8 +34741,8 @@
     ]
   },
   "sigilosos_processos": [],
-  "publicado_em": "28/11/2026 16:21",
+  "publicado_em": "28/11/2026 16:25",
   "arquivo_origem": "processos_tramitando_atual.xlsx",
   "consulta_publica": true,
-  "hash_publicacao": "d149e25f0fee8341277f0f6c4ed19c639a6e2c85f9e5dadba7026e7139d7f6e5"
+  "hash_publicacao": "aa6c2ea375edf7b47d01ac8614217d1fe5c772a7ae1e0f83476cec589ebe0797"
 }
