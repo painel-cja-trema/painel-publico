@@ -32,7 +32,7 @@
       "media_dias": 68.0,
       "maior_tempo": 214,
       "urgentes": 0,
-      "minutar": 2,
+      "minutar": 3,
       "julgados": 109,
       "percentual_julgados": 49.4,
       "arquivados": 114,
@@ -220,7 +220,7 @@
     },
     {
       "gabinete": "Gab. JA 2",
-      "tarefa_atual": "Petições não lidas; Realizar triagem ordinários",
+      "tarefa_atual": "Minutar ato; Petições não lidas",
       "quantidade": 1
     },
     {
@@ -503,6 +503,20 @@
   ],
   "minutar_processos": [
     {
+      "processo": "0601158-48.2026.6.10.0000",
+      "gabinete": "Gab. JA 2",
+      "classe": "CumSen",
+      "tarefa_atual": "Minutar ato; Petições não lidas",
+      "autuacao": "10/09/2026",
+      "desde": "10/09/2026",
+      "dias_tramitando": 79,
+      "julgado": true,
+      "data_julgamento": "24/09/2026",
+      "teor": "Julgado procedente o pedido em 24/09/2026",
+      "segredo_justica": "NÃO",
+      "responsavel_processo": ""
+    },
+    {
       "processo": "0601815-87.2026.6.10.0000",
       "gabinete": "Gab. JA 3",
       "classe": "RepEsp",
@@ -723,8 +737,8 @@
         "total_acervo": 79,
         "contagens": {
           "TRIAGEM_URGENTE": 0,
-          "TRIAGEM_ORDINARIA": 1,
-          "MINUTAR_ATO": 2,
+          "TRIAGEM_ORDINARIA": 0,
+          "MINUTAR_ATO": 3,
           "ASSINAR_ATO": 7,
           "LANCAR_MOVIMENTACAO": 0
         }
@@ -744,8 +758,8 @@
     ],
     "totais": {
       "TRIAGEM_URGENTE": 0,
-      "TRIAGEM_ORDINARIA": 10,
-      "MINUTAR_ATO": 12,
+      "TRIAGEM_ORDINARIA": 9,
+      "MINUTAR_ATO": 13,
       "ASSINAR_ATO": 13,
       "LANCAR_MOVIMENTACAO": 2
     },
@@ -807,20 +821,6 @@
         "julgado": true,
         "data_julgamento": "14/09/2026",
         "teor": "Julgado procedente o pedido em 14/09/2026",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0601158-48.2026.6.10.0000",
-        "gabinete": "Gab. JA 2",
-        "classe": "CumSen",
-        "tarefa_atual": "Petições não lidas; Realizar triagem ordinários",
-        "autuacao": "10/09/2026",
-        "desde": "10/09/2026",
-        "dias_tramitando": 79,
-        "julgado": true,
-        "data_julgamento": "24/09/2026",
-        "teor": "Julgado procedente o pedido em 24/09/2026",
         "segredo_justica": "NÃO",
         "responsavel_processo": ""
       },
@@ -896,6 +896,20 @@
       }
     ],
     "MINUTAR_ATO": [
+      {
+        "processo": "0601158-48.2026.6.10.0000",
+        "gabinete": "Gab. JA 2",
+        "classe": "CumSen",
+        "tarefa_atual": "Minutar ato; Petições não lidas",
+        "autuacao": "10/09/2026",
+        "desde": "10/09/2026",
+        "dias_tramitando": 79,
+        "julgado": true,
+        "data_julgamento": "24/09/2026",
+        "teor": "Julgado procedente o pedido em 24/09/2026",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      },
       {
         "processo": "0601815-87.2026.6.10.0000",
         "gabinete": "Gab. JA 3",
@@ -1466,16 +1480,6 @@
         "total": 2
       },
       {
-        "codigo": "peticoes-nao-lidas-realizar-triagem-ordinarios",
-        "tarefa": "Petições não lidas; Realizar triagem ordinários",
-        "contagens": {
-          "Gabinete Juiz Auxiliar 1": 1,
-          "Gabinete Juiz Auxiliar 2": 1,
-          "Gabinete Juiz Auxiliar 3": 0
-        },
-        "total": 2
-      },
-      {
         "codigo": "registrar-ciencia-intimacao-pessoal",
         "tarefa": "Registrar ciência intimação pessoal",
         "contagens": {
@@ -1588,6 +1592,26 @@
       {
         "codigo": "minutar-relatorio-voto-e-ementa",
         "tarefa": "Minutar Relatório, Voto e Ementa",
+        "contagens": {
+          "Gabinete Juiz Auxiliar 1": 1,
+          "Gabinete Juiz Auxiliar 2": 0,
+          "Gabinete Juiz Auxiliar 3": 0
+        },
+        "total": 1
+      },
+      {
+        "codigo": "minutar-ato-peticoes-nao-lidas",
+        "tarefa": "Minutar ato; Petições não lidas",
+        "contagens": {
+          "Gabinete Juiz Auxiliar 1": 0,
+          "Gabinete Juiz Auxiliar 2": 1,
+          "Gabinete Juiz Auxiliar 3": 0
+        },
+        "total": 1
+      },
+      {
+        "codigo": "peticoes-nao-lidas-realizar-triagem-ordinarios",
+        "tarefa": "Petições não lidas; Realizar triagem ordinários",
         "contagens": {
           "Gabinete Juiz Auxiliar 1": 1,
           "Gabinete Juiz Auxiliar 2": 0,
@@ -4333,36 +4357,6 @@
         "responsavel_processo": ""
       }
     ],
-    "peticoes-nao-lidas-realizar-triagem-ordinarios": [
-      {
-        "processo": "0601146-34.2026.6.10.0000",
-        "gabinete": "Gab. JA 1",
-        "classe": "CumSen",
-        "tarefa_atual": "Petições não lidas; Realizar triagem ordinários",
-        "autuacao": "10/09/2026",
-        "desde": "10/09/2026",
-        "dias_tramitando": 79,
-        "julgado": true,
-        "data_julgamento": "14/09/2026",
-        "teor": "Julgado procedente o pedido em 14/09/2026",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0601158-48.2026.6.10.0000",
-        "gabinete": "Gab. JA 2",
-        "classe": "CumSen",
-        "tarefa_atual": "Petições não lidas; Realizar triagem ordinários",
-        "autuacao": "10/09/2026",
-        "desde": "10/09/2026",
-        "dias_tramitando": 79,
-        "julgado": true,
-        "data_julgamento": "24/09/2026",
-        "teor": "Julgado procedente o pedido em 24/09/2026",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      }
-    ],
     "registrar-ciencia-intimacao-pessoal": [
       {
         "processo": "0601018-14.2026.6.10.0000",
@@ -4593,6 +4587,38 @@
         "julgado": false,
         "data_julgamento": "",
         "teor": "",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      }
+    ],
+    "minutar-ato-peticoes-nao-lidas": [
+      {
+        "processo": "0601158-48.2026.6.10.0000",
+        "gabinete": "Gab. JA 2",
+        "classe": "CumSen",
+        "tarefa_atual": "Minutar ato; Petições não lidas",
+        "autuacao": "10/09/2026",
+        "desde": "10/09/2026",
+        "dias_tramitando": 79,
+        "julgado": true,
+        "data_julgamento": "24/09/2026",
+        "teor": "Julgado procedente o pedido em 24/09/2026",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      }
+    ],
+    "peticoes-nao-lidas-realizar-triagem-ordinarios": [
+      {
+        "processo": "0601146-34.2026.6.10.0000",
+        "gabinete": "Gab. JA 1",
+        "classe": "CumSen",
+        "tarefa_atual": "Petições não lidas; Realizar triagem ordinários",
+        "autuacao": "10/09/2026",
+        "desde": "10/09/2026",
+        "dias_tramitando": 79,
+        "julgado": true,
+        "data_julgamento": "14/09/2026",
+        "teor": "Julgado procedente o pedido em 14/09/2026",
         "segredo_justica": "NÃO",
         "responsavel_processo": ""
       }
@@ -5936,7 +5962,7 @@
         "processo": "0601158-48.2026.6.10.0000",
         "gabinete": "Gab. JA 2",
         "classe": "CumSen",
-        "tarefa_atual": "Petições não lidas; Realizar triagem ordinários",
+        "tarefa_atual": "Minutar ato; Petições não lidas",
         "autuacao": "10/09/2026",
         "desde": "10/09/2026",
         "dias_tramitando": 79,
@@ -9924,7 +9950,7 @@
       "processo": "0601158-48.2026.6.10.0000",
       "gabinete": "Gab. JA 2",
       "classe": "CumSen",
-      "tarefa_atual": "Petições não lidas; Realizar triagem ordinários",
+      "tarefa_atual": "Minutar ato; Petições não lidas",
       "autuacao": "10/09/2026",
       "desde": "10/09/2026",
       "dias_tramitando": 79,
@@ -23122,7 +23148,7 @@
       "processo": "0601158-48.2026.6.10.0000",
       "gabinete": "Gab. JA 2",
       "classe": "CumSen",
-      "tarefa_atual": "Petições não lidas; Realizar triagem ordinários",
+      "tarefa_atual": "Minutar ato; Petições não lidas",
       "autuacao": "10/09/2026",
       "desde": "10/09/2026",
       "dias_tramitando": 79,
@@ -33960,7 +33986,7 @@
       "processo": "0601158-48.2026.6.10.0000",
       "gabinete": "Gab. JA 2",
       "classe": "CumSen",
-      "tarefa_atual": "Petições não lidas; Realizar triagem ordinários",
+      "tarefa_atual": "Minutar ato; Petições não lidas",
       "autuacao": "10/09/2026",
       "desde": "10/09/2026",
       "dias_tramitando": 79,
@@ -34801,8 +34827,8 @@
     ]
   },
   "sigilosos_processos": [],
-  "publicado_em": "28/11/2026 15:23",
+  "publicado_em": "28/11/2026 15:25",
   "arquivo_origem": "processos_tramitando_atual.xlsx",
   "consulta_publica": true,
-  "hash_publicacao": "b88ef0ded1f629da9f12f5d985a7ba542513f0241c0a3cae6f627884a5aac85c"
+  "hash_publicacao": "26e5668c03a8a2fdb00641cefe629ce0ecba999d9d3b500d625757053a0ad85a"
 }
