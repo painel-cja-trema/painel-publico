@@ -220,7 +220,7 @@
     },
     {
       "gabinete": "Gab. JA 2",
-      "tarefa_atual": "Elaborar Documentos",
+      "tarefa_atual": "Preparar comunicação",
       "quantidade": 1
     },
     {
@@ -300,7 +300,7 @@
     },
     {
       "gabinete": "Gab. JA 3",
-      "tarefa_atual": "Assinar ato",
+      "tarefa_atual": "Lançar movimento",
       "quantidade": 1
     },
     {
@@ -602,8 +602,8 @@
           "TRIAGEM_URGENTE": 0,
           "TRIAGEM_ORDINARIA": 0,
           "MINUTAR_ATO": 1,
-          "ASSINAR_ATO": 1,
-          "LANCAR_MOVIMENTACAO": 2
+          "ASSINAR_ATO": 0,
+          "LANCAR_MOVIMENTACAO": 3
         }
       }
     ],
@@ -611,8 +611,8 @@
       "TRIAGEM_URGENTE": 0,
       "TRIAGEM_ORDINARIA": 5,
       "MINUTAR_ATO": 2,
-      "ASSINAR_ATO": 26,
-      "LANCAR_MOVIMENTACAO": 2
+      "ASSINAR_ATO": 25,
+      "LANCAR_MOVIMENTACAO": 3
     },
     "total_acervo": 207
   },
@@ -862,20 +862,6 @@
         "responsavel_processo": ""
       },
       {
-        "processo": "0601820-12.2026.6.10.0000",
-        "gabinete": "Gab. JA 3",
-        "classe": "Rp",
-        "tarefa_atual": "Assinar ato",
-        "autuacao": "25/09/2026",
-        "desde": "29/11/2026",
-        "dias_tramitando": 65,
-        "julgado": false,
-        "data_julgamento": "",
-        "teor": "",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
         "processo": "0601828-86.2026.6.10.0000",
         "gabinete": "Gab. JA 2",
         "classe": "RepEsp",
@@ -1088,6 +1074,20 @@
     ],
     "LANCAR_MOVIMENTACAO": [
       {
+        "processo": "0601820-12.2026.6.10.0000",
+        "gabinete": "Gab. JA 3",
+        "classe": "Rp",
+        "tarefa_atual": "Lançar movimento",
+        "autuacao": "25/09/2026",
+        "desde": "29/11/2026",
+        "dias_tramitando": 65,
+        "julgado": false,
+        "data_julgamento": "",
+        "teor": "",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      },
+      {
         "processo": "0601938-85.2026.6.10.0000",
         "gabinete": "Gab. JA 3",
         "classe": "ED no(a) REC no(a) Rp",
@@ -1178,9 +1178,9 @@
         "contagens": {
           "Gabinete Juiz Auxiliar 1": 14,
           "Gabinete Juiz Auxiliar 2": 11,
-          "Gabinete Juiz Auxiliar 3": 1
+          "Gabinete Juiz Auxiliar 3": 0
         },
-        "total": 26
+        "total": 25
       },
       {
         "codigo": "analisar-resposta-do-expediente",
@@ -1289,16 +1289,6 @@
           "Gabinete Juiz Auxiliar 1": 0,
           "Gabinete Juiz Auxiliar 2": 0,
           "Gabinete Juiz Auxiliar 3": 2
-        },
-        "total": 2
-      },
-      {
-        "codigo": "elaborar-documentos",
-        "tarefa": "Elaborar Documentos",
-        "contagens": {
-          "Gabinete Juiz Auxiliar 1": 1,
-          "Gabinete Juiz Auxiliar 2": 1,
-          "Gabinete Juiz Auxiliar 3": 0
         },
         "total": 2
       },
@@ -1435,6 +1425,36 @@
       {
         "codigo": "atualizar-dados-do-processo",
         "tarefa": "Atualizar dados do processo",
+        "contagens": {
+          "Gabinete Juiz Auxiliar 1": 0,
+          "Gabinete Juiz Auxiliar 2": 1,
+          "Gabinete Juiz Auxiliar 3": 0
+        },
+        "total": 1
+      },
+      {
+        "codigo": "elaborar-documentos",
+        "tarefa": "Elaborar Documentos",
+        "contagens": {
+          "Gabinete Juiz Auxiliar 1": 1,
+          "Gabinete Juiz Auxiliar 2": 0,
+          "Gabinete Juiz Auxiliar 3": 0
+        },
+        "total": 1
+      },
+      {
+        "codigo": "lancar-movimento",
+        "tarefa": "Lançar movimento",
+        "contagens": {
+          "Gabinete Juiz Auxiliar 1": 0,
+          "Gabinete Juiz Auxiliar 2": 0,
+          "Gabinete Juiz Auxiliar 3": 1
+        },
+        "total": 1
+      },
+      {
+        "codigo": "preparar-comunicacao",
+        "tarefa": "Preparar comunicação",
         "contagens": {
           "Gabinete Juiz Auxiliar 1": 0,
           "Gabinete Juiz Auxiliar 2": 1,
@@ -2208,7 +2228,7 @@
         "tarefa_atual": "Aguardando julgamento do recurso interno",
         "autuacao": "23/09/2026",
         "desde": "14/11/2026",
-        "dias_tramitando": 66,
+        "dias_tramitando": 67,
         "julgado": true,
         "data_julgamento": "10/11/2026",
         "teor": "Julgado procedente em parte do pedido em 10/11/2026",
@@ -2972,20 +2992,6 @@
         "julgado": true,
         "data_julgamento": "06/11/2026",
         "teor": "Julgado procedente o pedido em 06/11/2026",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0601820-12.2026.6.10.0000",
-        "gabinete": "Gab. JA 3",
-        "classe": "Rp",
-        "tarefa_atual": "Assinar ato",
-        "autuacao": "25/09/2026",
-        "desde": "29/11/2026",
-        "dias_tramitando": 65,
-        "julgado": false,
-        "data_julgamento": "",
-        "teor": "",
         "segredo_justica": "NÃO",
         "responsavel_processo": ""
       },
@@ -4020,36 +4026,6 @@
         "responsavel_processo": ""
       }
     ],
-    "elaborar-documentos": [
-      {
-        "processo": "0601110-89.2026.6.10.0000",
-        "gabinete": "Gab. JA 1",
-        "classe": "Rp",
-        "tarefa_atual": "Elaborar Documentos",
-        "autuacao": "06/09/2026",
-        "desde": "28/11/2026",
-        "dias_tramitando": 83,
-        "julgado": true,
-        "data_julgamento": "25/11/2026",
-        "teor": "Não conhecido o recurso de COLIGAÇÃO BRASIL JUSTO, MARANHÃO GRANDE em 25/11/2026",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0601920-64.2026.6.10.0000",
-        "gabinete": "Gab. JA 2",
-        "classe": "Rp",
-        "tarefa_atual": "Elaborar Documentos",
-        "autuacao": "02/10/2026",
-        "desde": "29/11/2026",
-        "dias_tramitando": 57,
-        "julgado": false,
-        "data_julgamento": "",
-        "teor": "",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      }
-    ],
     "minutar-relatorio-voto-e-ementa": [
       {
         "processo": "0601252-93.2026.6.10.0000",
@@ -4391,6 +4367,54 @@
         "classe": "Rp",
         "tarefa_atual": "Atualizar dados do processo",
         "autuacao": "03/10/2026",
+        "desde": "29/11/2026",
+        "dias_tramitando": 57,
+        "julgado": false,
+        "data_julgamento": "",
+        "teor": "",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      }
+    ],
+    "elaborar-documentos": [
+      {
+        "processo": "0601110-89.2026.6.10.0000",
+        "gabinete": "Gab. JA 1",
+        "classe": "Rp",
+        "tarefa_atual": "Elaborar Documentos",
+        "autuacao": "06/09/2026",
+        "desde": "28/11/2026",
+        "dias_tramitando": 83,
+        "julgado": true,
+        "data_julgamento": "25/11/2026",
+        "teor": "Não conhecido o recurso de COLIGAÇÃO BRASIL JUSTO, MARANHÃO GRANDE em 25/11/2026",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      }
+    ],
+    "lancar-movimento": [
+      {
+        "processo": "0601820-12.2026.6.10.0000",
+        "gabinete": "Gab. JA 3",
+        "classe": "Rp",
+        "tarefa_atual": "Lançar movimento",
+        "autuacao": "25/09/2026",
+        "desde": "29/11/2026",
+        "dias_tramitando": 65,
+        "julgado": false,
+        "data_julgamento": "",
+        "teor": "",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      }
+    ],
+    "preparar-comunicacao": [
+      {
+        "processo": "0601920-64.2026.6.10.0000",
+        "gabinete": "Gab. JA 2",
+        "classe": "Rp",
+        "tarefa_atual": "Preparar comunicação",
+        "autuacao": "02/10/2026",
         "desde": "29/11/2026",
         "dias_tramitando": 57,
         "julgado": false,
@@ -5954,7 +5978,7 @@
         "tarefa_atual": "Aguardando julgamento do recurso interno",
         "autuacao": "23/09/2026",
         "desde": "14/11/2026",
-        "dias_tramitando": 66,
+        "dias_tramitando": 67,
         "julgado": true,
         "data_julgamento": "10/11/2026",
         "teor": "Julgado procedente em parte do pedido em 10/11/2026",
@@ -6175,7 +6199,7 @@
         "processo": "0601920-64.2026.6.10.0000",
         "gabinete": "Gab. JA 2",
         "classe": "Rp",
-        "tarefa_atual": "Elaborar Documentos",
+        "tarefa_atual": "Preparar comunicação",
         "autuacao": "02/10/2026",
         "desde": "29/11/2026",
         "dias_tramitando": 57,
@@ -6891,7 +6915,7 @@
         "processo": "0601820-12.2026.6.10.0000",
         "gabinete": "Gab. JA 3",
         "classe": "Rp",
-        "tarefa_atual": "Assinar ato",
+        "tarefa_atual": "Lançar movimento",
         "autuacao": "25/09/2026",
         "desde": "29/11/2026",
         "dias_tramitando": 65,
@@ -7402,7 +7426,7 @@
       "classe": "Rp",
       "teor": "Julgado procedente em parte do pedido em 10/11/2026",
       "data_julgamento": "10/11/2026",
-      "dias_tramitando": 66
+      "dias_tramitando": 67
     },
     {
       "processo": "0601894-66.2026.6.10.0000",
@@ -7946,7 +7970,7 @@
       "processo": "0601820-12.2026.6.10.0000",
       "gabinete": "Gab. JA 3",
       "classe": "Rp",
-      "tarefa_atual": "Assinar ato",
+      "tarefa_atual": "Lançar movimento",
       "autuacao": "25/09/2026",
       "desde": "29/11/2026",
       "dias_tramitando": 65,
@@ -8156,7 +8180,7 @@
       "processo": "0601920-64.2026.6.10.0000",
       "gabinete": "Gab. JA 2",
       "classe": "Rp",
-      "tarefa_atual": "Elaborar Documentos",
+      "tarefa_atual": "Preparar comunicação",
       "autuacao": "02/10/2026",
       "desde": "29/11/2026",
       "dias_tramitando": 57,
@@ -10124,7 +10148,7 @@
       "tarefa_atual": "Aguardando julgamento do recurso interno",
       "autuacao": "23/09/2026",
       "desde": "14/11/2026",
-      "dias_tramitando": 66,
+      "dias_tramitando": 67,
       "julgado": true,
       "data_julgamento": "10/11/2026",
       "teor": "Julgado procedente em parte do pedido em 10/11/2026",
@@ -10247,7 +10271,7 @@
       "processo": "0601820-12.2026.6.10.0000",
       "gabinete": "Gab. JA 3",
       "classe": "Rp",
-      "tarefa_atual": "Assinar ato",
+      "tarefa_atual": "Lançar movimento",
       "autuacao": "25/09/2026",
       "desde": "29/11/2026",
       "dias_tramitando": 65,
@@ -10723,7 +10747,7 @@
       "processo": "0601920-64.2026.6.10.0000",
       "gabinete": "Gab. JA 2",
       "classe": "Rp",
-      "tarefa_atual": "Elaborar Documentos",
+      "tarefa_atual": "Preparar comunicação",
       "autuacao": "02/10/2026",
       "desde": "29/11/2026",
       "dias_tramitando": 57,
@@ -23322,7 +23346,7 @@
       "tarefa_atual": "Aguardando julgamento do recurso interno",
       "autuacao": "23/09/2026",
       "desde": "14/11/2026",
-      "dias_tramitando": 66,
+      "dias_tramitando": 67,
       "julgado": true,
       "data_julgamento": "10/11/2026",
       "teor": "Julgado procedente em parte do pedido em 10/11/2026",
@@ -23445,7 +23469,7 @@
       "processo": "0601820-12.2026.6.10.0000",
       "gabinete": "Gab. JA 3",
       "classe": "Rp",
-      "tarefa_atual": "Assinar ato",
+      "tarefa_atual": "Lançar movimento",
       "autuacao": "25/09/2026",
       "desde": "29/11/2026",
       "dias_tramitando": 65,
@@ -23921,7 +23945,7 @@
       "processo": "0601920-64.2026.6.10.0000",
       "gabinete": "Gab. JA 2",
       "classe": "Rp",
-      "tarefa_atual": "Elaborar Documentos",
+      "tarefa_atual": "Preparar comunicação",
       "autuacao": "02/10/2026",
       "desde": "29/11/2026",
       "dias_tramitando": 57,
@@ -34006,7 +34030,7 @@
       "tarefa_atual": "Aguardando julgamento do recurso interno",
       "autuacao": "23/09/2026",
       "desde": "14/11/2026",
-      "dias_tramitando": 66,
+      "dias_tramitando": 67,
       "julgado": true,
       "data_julgamento": "10/11/2026",
       "teor": "Julgado procedente em parte do pedido em 10/11/2026",
@@ -34536,8 +34560,8 @@
     ]
   },
   "sigilosos_processos": [],
-  "publicado_em": "29/11/2026 17:05",
+  "publicado_em": "29/11/2026 17:06",
   "arquivo_origem": "processos_tramitando_atual.xlsx",
   "consulta_publica": true,
-  "hash_publicacao": "4574ddddace1ffc62e682b3c8ab26f3cdd8b5cba10156842d3ed4881c285a24f"
+  "hash_publicacao": "9cad662378e8881237db3dd6830b2fe527fd4cc7e706510960fda8fdcc5be0ea"
 }
