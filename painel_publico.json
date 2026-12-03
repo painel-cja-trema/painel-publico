@@ -13,7 +13,7 @@
       "media_dias": 76.9,
       "maior_tempo": 239,
       "urgentes": 0,
-      "minutar": 0,
+      "minutar": 1,
       "julgados": 112,
       "percentual_julgados": 57.8,
       "arquivados": 117,
@@ -90,11 +90,6 @@
     },
     {
       "gabinete": "Gab. JA 1",
-      "tarefa_atual": "Petições não lidas; Realizar triagem ordinários",
-      "quantidade": 3
-    },
-    {
-      "gabinete": "Gab. JA 1",
       "tarefa_atual": "Realizar triagem ordinários",
       "quantidade": 3
     },
@@ -106,6 +101,11 @@
     {
       "gabinete": "Gab. JA 1",
       "tarefa_atual": "Aguarda Julgamento - incluído em pauta virtual; Elaborar extrato da ata; Processo incluído em pauta virtual; Selecionar documentos para acórdão - Gabinete; Verificar inclusão de notas orais",
+      "quantidade": 2
+    },
+    {
+      "gabinete": "Gab. JA 1",
+      "tarefa_atual": "Petições não lidas; Realizar triagem ordinários",
       "quantidade": 2
     },
     {
@@ -131,6 +131,11 @@
     {
       "gabinete": "Gab. JA 1",
       "tarefa_atual": "Minutar Relatório, Voto e Ementa",
+      "quantidade": 1
+    },
+    {
+      "gabinete": "Gab. JA 1",
+      "tarefa_atual": "Minutar ato; Petições não lidas",
       "quantidade": 1
     },
     {
@@ -469,7 +474,13 @@
       "segredo_justica": "NÃO"
     }
   ],
-  "minutar_cja1": [],
+  "minutar_cja1": [
+    {
+      "processo": "0600103-28.2026.6.10.0076",
+      "classe": "NIP",
+      "dias_tramitando": 8
+    }
+  ],
   "minutar_processos": [
     {
       "processo": "0600222-23.2026.6.10.0000",
@@ -526,6 +537,20 @@
       "teor": "",
       "segredo_justica": "NÃO",
       "responsavel_processo": ""
+    },
+    {
+      "processo": "0600103-28.2026.6.10.0076",
+      "gabinete": "Gab. JA 1",
+      "classe": "NIP",
+      "tarefa_atual": "Minutar ato; Petições não lidas",
+      "autuacao": "25/11/2026",
+      "desde": "25/11/2026",
+      "dias_tramitando": 8,
+      "julgado": false,
+      "data_julgamento": "",
+      "teor": "",
+      "segredo_justica": "NÃO",
+      "responsavel_processo": ""
     }
   ],
   "tarefas_criticas": {
@@ -568,8 +593,8 @@
         "total_acervo": 64,
         "contagens": {
           "TRIAGEM_URGENTE": 0,
-          "TRIAGEM_ORDINARIA": 6,
-          "MINUTAR_ATO": 0,
+          "TRIAGEM_ORDINARIA": 5,
+          "MINUTAR_ATO": 1,
           "ASSINAR_ATO": 0,
           "LANCAR_MOVIMENTACAO": 0
         }
@@ -601,8 +626,8 @@
     ],
     "totais": {
       "TRIAGEM_URGENTE": 0,
-      "TRIAGEM_ORDINARIA": 11,
-      "MINUTAR_ATO": 4,
+      "TRIAGEM_ORDINARIA": 10,
+      "MINUTAR_ATO": 5,
       "ASSINAR_ATO": 1,
       "LANCAR_MOVIMENTACAO": 0
     },
@@ -724,20 +749,6 @@
         "responsavel_processo": ""
       },
       {
-        "processo": "0600103-28.2026.6.10.0076",
-        "gabinete": "Gab. JA 1",
-        "classe": "NIP",
-        "tarefa_atual": "Petições não lidas; Realizar triagem ordinários",
-        "autuacao": "25/11/2026",
-        "desde": "25/11/2026",
-        "dias_tramitando": 8,
-        "julgado": false,
-        "data_julgamento": "",
-        "teor": "",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
         "processo": "0600104-13.2026.6.10.0076",
         "gabinete": "Gab. JA 1",
         "classe": "NIP",
@@ -817,6 +828,20 @@
         "autuacao": "01/10/2026",
         "desde": "03/12/2026",
         "dias_tramitando": 63,
+        "julgado": false,
+        "data_julgamento": "",
+        "teor": "",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      },
+      {
+        "processo": "0600103-28.2026.6.10.0076",
+        "gabinete": "Gab. JA 1",
+        "classe": "NIP",
+        "tarefa_atual": "Minutar ato; Petições não lidas",
+        "autuacao": "25/11/2026",
+        "desde": "25/11/2026",
+        "dias_tramitando": 8,
         "julgado": false,
         "data_julgamento": "",
         "teor": "",
@@ -988,16 +1013,6 @@
         "total": 3
       },
       {
-        "codigo": "peticoes-nao-lidas-realizar-triagem-ordinarios",
-        "tarefa": "Petições não lidas; Realizar triagem ordinários",
-        "contagens": {
-          "Gabinete Juiz Auxiliar 1": 3,
-          "Gabinete Juiz Auxiliar 2": 0,
-          "Gabinete Juiz Auxiliar 3": 0
-        },
-        "total": 3
-      },
-      {
         "codigo": "revisar-relatorio-voto-e-ementa",
         "tarefa": "Revisar Relatório, Voto e Ementa",
         "contagens": {
@@ -1006,6 +1021,16 @@
           "Gabinete Juiz Auxiliar 3": 0
         },
         "total": 3
+      },
+      {
+        "codigo": "peticoes-nao-lidas-realizar-triagem-ordinarios",
+        "tarefa": "Petições não lidas; Realizar triagem ordinários",
+        "contagens": {
+          "Gabinete Juiz Auxiliar 1": 2,
+          "Gabinete Juiz Auxiliar 2": 0,
+          "Gabinete Juiz Auxiliar 3": 0
+        },
+        "total": 2
       },
       {
         "codigo": "realizar-triagem-do-processo-sof",
@@ -1110,6 +1135,16 @@
       {
         "codigo": "minutar-relatorio-voto-e-ementa",
         "tarefa": "Minutar Relatório, Voto e Ementa",
+        "contagens": {
+          "Gabinete Juiz Auxiliar 1": 1,
+          "Gabinete Juiz Auxiliar 2": 0,
+          "Gabinete Juiz Auxiliar 3": 0
+        },
+        "total": 1
+      },
+      {
+        "codigo": "minutar-ato-peticoes-nao-lidas",
+        "tarefa": "Minutar ato; Petições não lidas",
         "contagens": {
           "Gabinete Juiz Auxiliar 1": 1,
           "Gabinete Juiz Auxiliar 2": 0,
@@ -3415,50 +3450,6 @@
         "responsavel_processo": ""
       }
     ],
-    "peticoes-nao-lidas-realizar-triagem-ordinarios": [
-      {
-        "processo": "0601817-57.2026.6.10.0000",
-        "gabinete": "Gab. JA 1",
-        "classe": "CumSen",
-        "tarefa_atual": "Petições não lidas; Realizar triagem ordinários",
-        "autuacao": "24/09/2026",
-        "desde": "24/09/2026",
-        "dias_tramitando": 69,
-        "julgado": true,
-        "data_julgamento": "03/10/2026",
-        "teor": "Julgado procedente em parte do pedido em 03/10/2026",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0600042-38.2026.6.10.0022",
-        "gabinete": "Gab. JA 1",
-        "classe": "NIP",
-        "tarefa_atual": "Petições não lidas; Realizar triagem ordinários",
-        "autuacao": "24/11/2026",
-        "desde": "24/11/2026",
-        "dias_tramitando": 9,
-        "julgado": false,
-        "data_julgamento": "",
-        "teor": "",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0600103-28.2026.6.10.0076",
-        "gabinete": "Gab. JA 1",
-        "classe": "NIP",
-        "tarefa_atual": "Petições não lidas; Realizar triagem ordinários",
-        "autuacao": "25/11/2026",
-        "desde": "25/11/2026",
-        "dias_tramitando": 8,
-        "julgado": false,
-        "data_julgamento": "",
-        "teor": "",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      }
-    ],
     "revisar-relatorio-voto-e-ementa": [
       {
         "processo": "0601789-89.2026.6.10.0000",
@@ -3496,6 +3487,36 @@
         "autuacao": "05/11/2026",
         "desde": "02/12/2026",
         "dias_tramitando": 28,
+        "julgado": false,
+        "data_julgamento": "",
+        "teor": "",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      }
+    ],
+    "peticoes-nao-lidas-realizar-triagem-ordinarios": [
+      {
+        "processo": "0601817-57.2026.6.10.0000",
+        "gabinete": "Gab. JA 1",
+        "classe": "CumSen",
+        "tarefa_atual": "Petições não lidas; Realizar triagem ordinários",
+        "autuacao": "24/09/2026",
+        "desde": "24/09/2026",
+        "dias_tramitando": 69,
+        "julgado": true,
+        "data_julgamento": "03/10/2026",
+        "teor": "Julgado procedente em parte do pedido em 03/10/2026",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      },
+      {
+        "processo": "0600042-38.2026.6.10.0022",
+        "gabinete": "Gab. JA 1",
+        "classe": "NIP",
+        "tarefa_atual": "Petições não lidas; Realizar triagem ordinários",
+        "autuacao": "24/11/2026",
+        "desde": "24/11/2026",
+        "dias_tramitando": 9,
         "julgado": false,
         "data_julgamento": "",
         "teor": "",
@@ -3685,7 +3706,23 @@
         "tarefa_atual": "Minutar Relatório, Voto e Ementa",
         "autuacao": "22/11/2026",
         "desde": "27/11/2026",
-        "dias_tramitando": 10,
+        "dias_tramitando": 11,
+        "julgado": false,
+        "data_julgamento": "",
+        "teor": "",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      }
+    ],
+    "minutar-ato-peticoes-nao-lidas": [
+      {
+        "processo": "0600103-28.2026.6.10.0076",
+        "gabinete": "Gab. JA 1",
+        "classe": "NIP",
+        "tarefa_atual": "Minutar ato; Petições não lidas",
+        "autuacao": "25/11/2026",
+        "desde": "25/11/2026",
+        "dias_tramitando": 8,
         "julgado": false,
         "data_julgamento": "",
         "teor": "",
@@ -4557,13 +4594,13 @@
         "responsavel_processo": ""
       },
       {
-        "processo": "0600087-02.2026.6.10.0003",
+        "processo": "0601252-93.2026.6.10.0000",
         "gabinete": "Gab. JA 1",
-        "classe": "NIP",
-        "tarefa_atual": "Processo com prazo em curso",
-        "autuacao": "23/11/2026",
-        "desde": "02/12/2026",
-        "dias_tramitando": 10,
+        "classe": "ED no(a) REC no(a) Rp",
+        "tarefa_atual": "Minutar Relatório, Voto e Ementa",
+        "autuacao": "22/11/2026",
+        "desde": "27/11/2026",
+        "dias_tramitando": 11,
         "julgado": false,
         "data_julgamento": "",
         "teor": "",
@@ -4571,12 +4608,12 @@
         "responsavel_processo": ""
       },
       {
-        "processo": "0601252-93.2026.6.10.0000",
+        "processo": "0600087-02.2026.6.10.0003",
         "gabinete": "Gab. JA 1",
-        "classe": "ED no(a) REC no(a) Rp",
-        "tarefa_atual": "Minutar Relatório, Voto e Ementa",
-        "autuacao": "22/11/2026",
-        "desde": "27/11/2026",
+        "classe": "NIP",
+        "tarefa_atual": "Processo com prazo em curso",
+        "autuacao": "23/11/2026",
+        "desde": "02/12/2026",
         "dias_tramitando": 10,
         "julgado": false,
         "data_julgamento": "",
@@ -4602,7 +4639,7 @@
         "processo": "0600103-28.2026.6.10.0076",
         "gabinete": "Gab. JA 1",
         "classe": "NIP",
-        "tarefa_atual": "Petições não lidas; Realizar triagem ordinários",
+        "tarefa_atual": "Minutar ato; Petições não lidas",
         "autuacao": "25/11/2026",
         "desde": "25/11/2026",
         "dias_tramitando": 8,
@@ -7291,7 +7328,7 @@
       "processo": "0600103-28.2026.6.10.0076",
       "gabinete": "Gab. JA 1",
       "classe": "NIP",
-      "tarefa_atual": "Petições não lidas; Realizar triagem ordinários",
+      "tarefa_atual": "Minutar ato; Petições não lidas",
       "autuacao": "25/11/2026",
       "desde": "25/11/2026",
       "dias_tramitando": 8,
@@ -9783,7 +9820,7 @@
       "processo": "0600103-28.2026.6.10.0076",
       "gabinete": "Gab. JA 1",
       "classe": "NIP",
-      "tarefa_atual": "Petições não lidas; Realizar triagem ordinários",
+      "tarefa_atual": "Minutar ato; Petições não lidas",
       "autuacao": "25/11/2026",
       "desde": "25/11/2026",
       "dias_tramitando": 8,
@@ -22853,7 +22890,7 @@
       "processo": "0600103-28.2026.6.10.0076",
       "gabinete": "Gab. JA 1",
       "classe": "NIP",
-      "tarefa_atual": "Petições não lidas; Realizar triagem ordinários",
+      "tarefa_atual": "Minutar ato; Petições não lidas",
       "autuacao": "25/11/2026",
       "desde": "25/11/2026",
       "dias_tramitando": 8,
@@ -26411,13 +26448,13 @@
       "responsavel_processo": ""
     },
     {
-      "processo": "0600962-78.2026.6.10.0000",
-      "gabinete": "Gab. JA 3",
+      "processo": "0601252-93.2026.6.10.0000",
+      "gabinete": "Gab. JA 1",
       "classe": "ED no(a) REC no(a) Rp",
-      "tarefa_atual": "Analisar Acórdão Assinado - SJD; Analisar Processos; Processo julgado",
-      "autuacao": "23/11/2026",
-      "desde": "23/11/2026",
-      "dias_tramitando": 10,
+      "tarefa_atual": "Minutar Relatório, Voto e Ementa",
+      "autuacao": "22/11/2026",
+      "desde": "27/11/2026",
+      "dias_tramitando": 11,
       "julgado": false,
       "data_julgamento": "",
       "teor": "",
@@ -26425,12 +26462,12 @@
       "responsavel_processo": ""
     },
     {
-      "processo": "0601252-93.2026.6.10.0000",
-      "gabinete": "Gab. JA 1",
+      "processo": "0600962-78.2026.6.10.0000",
+      "gabinete": "Gab. JA 3",
       "classe": "ED no(a) REC no(a) Rp",
-      "tarefa_atual": "Minutar Relatório, Voto e Ementa",
-      "autuacao": "22/11/2026",
-      "desde": "27/11/2026",
+      "tarefa_atual": "Analisar Acórdão Assinado - SJD; Analisar Processos; Processo julgado",
+      "autuacao": "23/11/2026",
+      "desde": "23/11/2026",
       "dias_tramitando": 10,
       "julgado": false,
       "data_julgamento": "",
@@ -33243,8 +33280,8 @@
     ]
   },
   "sigilosos_processos": [],
-  "publicado_em": "03/12/2026 16:32",
+  "publicado_em": "03/12/2026 16:35",
   "arquivo_origem": "processos_tramitando_atual.xlsx",
   "consulta_publica": true,
-  "hash_publicacao": "9d76b2c60526cb6e656ec8d2d70f89f38496080564a675f620c14f8cefec88ae"
+  "hash_publicacao": "e7d23b64d1e8093d26ede84a6300fce9ed32bd127423415e04a3c1c71f837a59"
 }
