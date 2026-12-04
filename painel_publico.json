@@ -220,6 +220,11 @@
     },
     {
       "gabinete": "Gab. JA 2",
+      "tarefa_atual": "Analisar Petição Avulsa; Petições não lidas; Registrar ciência intimação pessoal",
+      "quantidade": 1
+    },
+    {
+      "gabinete": "Gab. JA 2",
       "tarefa_atual": "Analisar Processos",
       "quantidade": 1
     },
@@ -251,11 +256,6 @@
     {
       "gabinete": "Gab. JA 2",
       "tarefa_atual": "Processo com prazo em curso; Registrar recurso",
-      "quantidade": 1
-    },
-    {
-      "gabinete": "Gab. JA 2",
-      "tarefa_atual": "Registrar ciência intimação pessoal",
       "quantidade": 1
     },
     {
@@ -1241,6 +1241,16 @@
         "total": 1
       },
       {
+        "codigo": "analisar-peticao-avulsa-peticoes-nao-lidas-registrar-ciencia-intimacao-pessoal",
+        "tarefa": "Analisar Petição Avulsa; Petições não lidas; Registrar ciência intimação pessoal",
+        "contagens": {
+          "Gabinete Juiz Auxiliar 1": 0,
+          "Gabinete Juiz Auxiliar 2": 1,
+          "Gabinete Juiz Auxiliar 3": 0
+        },
+        "total": 1
+      },
+      {
         "codigo": "analisar-processos-processo-julgado",
         "tarefa": "Analisar Processos; Processo julgado",
         "contagens": {
@@ -1297,16 +1307,6 @@
           "Gabinete Juiz Auxiliar 1": 0,
           "Gabinete Juiz Auxiliar 2": 0,
           "Gabinete Juiz Auxiliar 3": 1
-        },
-        "total": 1
-      },
-      {
-        "codigo": "registrar-ciencia-intimacao-pessoal",
-        "tarefa": "Registrar ciência intimação pessoal",
-        "contagens": {
-          "Gabinete Juiz Auxiliar 1": 0,
-          "Gabinete Juiz Auxiliar 2": 1,
-          "Gabinete Juiz Auxiliar 3": 0
         },
         "total": 1
       }
@@ -2164,7 +2164,7 @@
         "tarefa_atual": "Aguardando julgamento do recurso interno",
         "autuacao": "22/09/2026",
         "desde": "06/10/2026",
-        "dias_tramitando": 72,
+        "dias_tramitando": 73,
         "julgado": true,
         "data_julgamento": "03/10/2026",
         "teor": "Julgado procedente o pedido em 03/10/2026",
@@ -3812,6 +3812,22 @@
         "responsavel_processo": ""
       }
     ],
+    "analisar-peticao-avulsa-peticoes-nao-lidas-registrar-ciencia-intimacao-pessoal": [
+      {
+        "processo": "0601882-52.2026.6.10.0000",
+        "gabinete": "Gab. JA 2",
+        "classe": "Rp",
+        "tarefa_atual": "Analisar Petição Avulsa; Petições não lidas; Registrar ciência intimação pessoal",
+        "autuacao": "01/10/2026",
+        "desde": "01/10/2026",
+        "dias_tramitando": 64,
+        "julgado": false,
+        "data_julgamento": "",
+        "teor": "",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      }
+    ],
     "analisar-processos-processo-julgado": [
       {
         "processo": "0600962-78.2026.6.10.0000",
@@ -3904,22 +3920,6 @@
         "julgado": true,
         "data_julgamento": "14/09/2026",
         "teor": "Julgado procedente em parte do pedido em 14/09/2026",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      }
-    ],
-    "registrar-ciencia-intimacao-pessoal": [
-      {
-        "processo": "0601882-52.2026.6.10.0000",
-        "gabinete": "Gab. JA 2",
-        "classe": "Rp",
-        "tarefa_atual": "Registrar ciência intimação pessoal",
-        "autuacao": "01/10/2026",
-        "desde": "09/11/2026",
-        "dias_tramitando": 64,
-        "julgado": false,
-        "data_julgamento": "",
-        "teor": "",
         "segredo_justica": "NÃO",
         "responsavel_processo": ""
       }
@@ -4270,7 +4270,7 @@
         "tarefa_atual": "Aguardando julgamento do recurso interno",
         "autuacao": "22/09/2026",
         "desde": "06/10/2026",
-        "dias_tramitando": 72,
+        "dias_tramitando": 73,
         "julgado": true,
         "data_julgamento": "03/10/2026",
         "teor": "Julgado procedente o pedido em 03/10/2026",
@@ -5431,9 +5431,9 @@
         "processo": "0601882-52.2026.6.10.0000",
         "gabinete": "Gab. JA 2",
         "classe": "Rp",
-        "tarefa_atual": "Registrar ciência intimação pessoal",
+        "tarefa_atual": "Analisar Petição Avulsa; Petições não lidas; Registrar ciência intimação pessoal",
         "autuacao": "01/10/2026",
-        "desde": "09/11/2026",
+        "desde": "01/10/2026",
         "dias_tramitando": 64,
         "julgado": false,
         "data_julgamento": "",
@@ -7194,9 +7194,9 @@
       "processo": "0601882-52.2026.6.10.0000",
       "gabinete": "Gab. JA 2",
       "classe": "Rp",
-      "tarefa_atual": "Registrar ciência intimação pessoal",
+      "tarefa_atual": "Analisar Petição Avulsa; Petições não lidas; Registrar ciência intimação pessoal",
       "autuacao": "01/10/2026",
-      "desde": "09/11/2026",
+      "desde": "01/10/2026",
       "dias_tramitando": 64,
       "julgado": false,
       "data_julgamento": "",
@@ -8984,7 +8984,7 @@
       "tarefa_atual": "Aguardando julgamento do recurso interno",
       "autuacao": "22/09/2026",
       "desde": "06/10/2026",
-      "dias_tramitando": 72,
+      "dias_tramitando": 73,
       "julgado": true,
       "data_julgamento": "03/10/2026",
       "teor": "Julgado procedente o pedido em 03/10/2026",
@@ -9387,9 +9387,9 @@
       "processo": "0601882-52.2026.6.10.0000",
       "gabinete": "Gab. JA 2",
       "classe": "Rp",
-      "tarefa_atual": "Registrar ciência intimação pessoal",
+      "tarefa_atual": "Analisar Petição Avulsa; Petições não lidas; Registrar ciência intimação pessoal",
       "autuacao": "01/10/2026",
-      "desde": "09/11/2026",
+      "desde": "01/10/2026",
       "dias_tramitando": 64,
       "julgado": false,
       "data_julgamento": "",
@@ -22517,7 +22517,7 @@
       "tarefa_atual": "Aguardando julgamento do recurso interno",
       "autuacao": "22/09/2026",
       "desde": "06/10/2026",
-      "dias_tramitando": 72,
+      "dias_tramitando": 73,
       "julgado": true,
       "data_julgamento": "03/10/2026",
       "teor": "Julgado procedente o pedido em 03/10/2026",
@@ -22920,9 +22920,9 @@
       "processo": "0601882-52.2026.6.10.0000",
       "gabinete": "Gab. JA 2",
       "classe": "Rp",
-      "tarefa_atual": "Registrar ciência intimação pessoal",
+      "tarefa_atual": "Analisar Petição Avulsa; Petições não lidas; Registrar ciência intimação pessoal",
       "autuacao": "01/10/2026",
-      "desde": "09/11/2026",
+      "desde": "01/10/2026",
       "dias_tramitando": 64,
       "julgado": false,
       "data_julgamento": "",
@@ -33356,7 +33356,7 @@
       "tarefa_atual": "Aguardando julgamento do recurso interno",
       "autuacao": "22/09/2026",
       "desde": "06/10/2026",
-      "dias_tramitando": 72,
+      "dias_tramitando": 73,
       "julgado": true,
       "data_julgamento": "03/10/2026",
       "teor": "Julgado procedente o pedido em 03/10/2026",
@@ -33942,8 +33942,8 @@
     ]
   },
   "sigilosos_processos": [],
-  "publicado_em": "04/12/2026 17:20",
+  "publicado_em": "04/12/2026 17:21",
   "arquivo_origem": "processos_tramitando_atual.xlsx",
   "consulta_publica": true,
-  "hash_publicacao": "2034756bfc75680ebbfdb05e6d8d4ced8b437ca0c8caadf9bc05efbc854d8b5b"
+  "hash_publicacao": "f3e62f9453664d0d096f17b614351ede4d2d2d31ccfef96afe4d9e51e2e03a09"
 }
