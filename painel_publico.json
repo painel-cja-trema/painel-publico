@@ -110,17 +110,22 @@
     },
     {
       "gabinete": "Gab. JA 1",
+      "tarefa_atual": "Aguardando julgamento do recurso interno; Petições descartadas; Petições descartadas",
+      "quantidade": 1
+    },
+    {
+      "gabinete": "Gab. JA 1",
       "tarefa_atual": "Aguardando julgamento do recurso interno; Petições não lidas",
       "quantidade": 1
     },
     {
       "gabinete": "Gab. JA 1",
-      "tarefa_atual": "Aguardando julgamento do recurso interno; Petições não lidas; Petições não lidas",
+      "tarefa_atual": "Analisar Acórdão Assinado - SJD; Analisar Processos; Processo julgado",
       "quantidade": 1
     },
     {
       "gabinete": "Gab. JA 1",
-      "tarefa_atual": "Analisar Acórdão Assinado - SJD; Analisar Processos; Processo julgado",
+      "tarefa_atual": "Analisar Acórdão Assinado - SJD; Processo com prazo em curso; Processo julgado",
       "quantidade": 1
     },
     {
@@ -136,11 +141,6 @@
     {
       "gabinete": "Gab. JA 1",
       "tarefa_atual": "Informar data de trânsito em julgado",
-      "quantidade": 1
-    },
-    {
-      "gabinete": "Gab. JA 1",
-      "tarefa_atual": "Lançar movimentos de julgamento colegiado; Processo com prazo em curso; Processo julgado",
       "quantidade": 1
     },
     {
@@ -564,7 +564,7 @@
           "TRIAGEM_ORDINARIA": 5,
           "MINUTAR_ATO": 0,
           "ASSINAR_ATO": 0,
-          "LANCAR_MOVIMENTACAO": 1
+          "LANCAR_MOVIMENTACAO": 0
         }
       },
       {
@@ -597,7 +597,7 @@
       "TRIAGEM_ORDINARIA": 10,
       "MINUTAR_ATO": 1,
       "ASSINAR_ATO": 11,
-      "LANCAR_MOVIMENTACAO": 1
+      "LANCAR_MOVIMENTACAO": 0
     },
     "total_acervo": 167
   },
@@ -917,22 +917,7 @@
         "responsavel_processo": ""
       }
     ],
-    "LANCAR_MOVIMENTACAO": [
-      {
-        "processo": "0600060-84.2026.6.10.0046",
-        "gabinete": "Gab. JA 1",
-        "classe": "REC no(a) Rp",
-        "tarefa_atual": "Lançar movimentos de julgamento colegiado; Processo com prazo em curso; Processo julgado",
-        "autuacao": "21/10/2026",
-        "desde": "21/10/2026",
-        "dias_tramitando": 49,
-        "julgado": false,
-        "data_julgamento": "",
-        "teor": "",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      }
-    ]
+    "LANCAR_MOVIMENTACAO": []
   },
   "entrada_comissao": {
     "codigo": "LIMINAR_CERTIFICACAO",
@@ -1160,8 +1145,8 @@
         "total": 1
       },
       {
-        "codigo": "aguardando-julgamento-do-recurso-interno-peticoes-nao-lidas-peticoes-nao-lidas",
-        "tarefa": "Aguardando julgamento do recurso interno; Petições não lidas; Petições não lidas",
+        "codigo": "aguardando-julgamento-do-recurso-interno-peticoes-descartadas-peticoes-descartadas",
+        "tarefa": "Aguardando julgamento do recurso interno; Petições descartadas; Petições descartadas",
         "contagens": {
           "Gabinete Juiz Auxiliar 1": 1,
           "Gabinete Juiz Auxiliar 2": 0,
@@ -1172,6 +1157,16 @@
       {
         "codigo": "analisar-acordao-assinado-sjd-analisar-processos-processo-julgado",
         "tarefa": "Analisar Acórdão Assinado - SJD; Analisar Processos; Processo julgado",
+        "contagens": {
+          "Gabinete Juiz Auxiliar 1": 1,
+          "Gabinete Juiz Auxiliar 2": 0,
+          "Gabinete Juiz Auxiliar 3": 0
+        },
+        "total": 1
+      },
+      {
+        "codigo": "analisar-acordao-assinado-sjd-processo-com-prazo-em-curso-processo-julgado",
+        "tarefa": "Analisar Acórdão Assinado - SJD; Processo com prazo em curso; Processo julgado",
         "contagens": {
           "Gabinete Juiz Auxiliar 1": 1,
           "Gabinete Juiz Auxiliar 2": 0,
@@ -1212,16 +1207,6 @@
       {
         "codigo": "informar-data-de-transito-em-julgado",
         "tarefa": "Informar data de trânsito em julgado",
-        "contagens": {
-          "Gabinete Juiz Auxiliar 1": 1,
-          "Gabinete Juiz Auxiliar 2": 0,
-          "Gabinete Juiz Auxiliar 3": 0
-        },
-        "total": 1
-      },
-      {
-        "codigo": "lancar-movimentos-de-julgamento-colegiado-processo-com-prazo-em-curso-processo-julgado",
-        "tarefa": "Lançar movimentos de julgamento colegiado; Processo com prazo em curso; Processo julgado",
         "contagens": {
           "Gabinete Juiz Auxiliar 1": 1,
           "Gabinete Juiz Auxiliar 2": 0,
@@ -3357,12 +3342,12 @@
         "responsavel_processo": ""
       }
     ],
-    "aguardando-julgamento-do-recurso-interno-peticoes-nao-lidas-peticoes-nao-lidas": [
+    "aguardando-julgamento-do-recurso-interno-peticoes-descartadas-peticoes-descartadas": [
       {
         "processo": "0601008-67.2026.6.10.0000",
         "gabinete": "Gab. JA 1",
         "classe": "RepEsp",
-        "tarefa_atual": "Aguardando julgamento do recurso interno; Petições não lidas; Petições não lidas",
+        "tarefa_atual": "Aguardando julgamento do recurso interno; Petições descartadas; Petições descartadas",
         "autuacao": "27/08/2026",
         "desde": "27/08/2026",
         "dias_tramitando": 104,
@@ -3382,6 +3367,22 @@
         "autuacao": "26/09/2026",
         "desde": "26/09/2026",
         "dias_tramitando": 74,
+        "julgado": false,
+        "data_julgamento": "",
+        "teor": "",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      }
+    ],
+    "analisar-acordao-assinado-sjd-processo-com-prazo-em-curso-processo-julgado": [
+      {
+        "processo": "0600060-84.2026.6.10.0046",
+        "gabinete": "Gab. JA 1",
+        "classe": "REC no(a) Rp",
+        "tarefa_atual": "Analisar Acórdão Assinado - SJD; Processo com prazo em curso; Processo julgado",
+        "autuacao": "21/10/2026",
+        "desde": "21/10/2026",
+        "dias_tramitando": 49,
         "julgado": false,
         "data_julgamento": "",
         "teor": "",
@@ -3446,22 +3447,6 @@
         "autuacao": "25/11/2026",
         "desde": "08/12/2026",
         "dias_tramitando": 14,
-        "julgado": false,
-        "data_julgamento": "",
-        "teor": "",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      }
-    ],
-    "lancar-movimentos-de-julgamento-colegiado-processo-com-prazo-em-curso-processo-julgado": [
-      {
-        "processo": "0600060-84.2026.6.10.0046",
-        "gabinete": "Gab. JA 1",
-        "classe": "REC no(a) Rp",
-        "tarefa_atual": "Lançar movimentos de julgamento colegiado; Processo com prazo em curso; Processo julgado",
-        "autuacao": "21/10/2026",
-        "desde": "21/10/2026",
-        "dias_tramitando": 49,
         "julgado": false,
         "data_julgamento": "",
         "teor": "",
@@ -3820,7 +3805,7 @@
         "processo": "0601008-67.2026.6.10.0000",
         "gabinete": "Gab. JA 1",
         "classe": "RepEsp",
-        "tarefa_atual": "Aguardando julgamento do recurso interno; Petições não lidas",
+        "tarefa_atual": "Aguardando julgamento do recurso interno; Petições descartadas",
         "autuacao": "27/08/2026",
         "desde": "27/08/2026",
         "dias_tramitando": 104,
@@ -4394,7 +4379,7 @@
         "processo": "0600060-84.2026.6.10.0046",
         "gabinete": "Gab. JA 1",
         "classe": "REC no(a) Rp",
-        "tarefa_atual": "Lançar movimentos de julgamento colegiado; Processo com prazo em curso; Processo julgado",
+        "tarefa_atual": "Analisar Acórdão Assinado - SJD; Processo com prazo em curso; Processo julgado",
         "autuacao": "21/10/2026",
         "desde": "21/10/2026",
         "dias_tramitando": 49,
@@ -7827,7 +7812,7 @@
       "processo": "0601008-67.2026.6.10.0000",
       "gabinete": "Gab. JA 1",
       "classe": "RepEsp",
-      "tarefa_atual": "Aguardando julgamento do recurso interno; Petições não lidas",
+      "tarefa_atual": "Aguardando julgamento do recurso interno; Petições descartadas",
       "autuacao": "27/08/2026",
       "desde": "27/08/2026",
       "dias_tramitando": 104,
@@ -21446,7 +21431,7 @@
       "processo": "0601008-67.2026.6.10.0000",
       "gabinete": "Gab. JA 1",
       "classe": "RepEsp",
-      "tarefa_atual": "Aguardando julgamento do recurso interno; Petições não lidas",
+      "tarefa_atual": "Aguardando julgamento do recurso interno; Petições descartadas",
       "autuacao": "27/08/2026",
       "desde": "27/08/2026",
       "dias_tramitando": 104,
@@ -26221,7 +26206,7 @@
       "processo": "0600060-84.2026.6.10.0046",
       "gabinete": "Gab. JA 1",
       "classe": "REC no(a) Rp",
-      "tarefa_atual": "Lançar movimentos de julgamento colegiado; Processo com prazo em curso; Processo julgado",
+      "tarefa_atual": "Analisar Acórdão Assinado - SJD; Processo com prazo em curso; Processo julgado",
       "autuacao": "21/10/2026",
       "desde": "21/10/2026",
       "dias_tramitando": 49,
@@ -32292,7 +32277,7 @@
       "processo": "0601008-67.2026.6.10.0000",
       "gabinete": "Gab. JA 1",
       "classe": "RepEsp",
-      "tarefa_atual": "Aguardando julgamento do recurso interno; Petições não lidas; Petições não lidas",
+      "tarefa_atual": "Aguardando julgamento do recurso interno; Petições descartadas; Petições descartadas",
       "autuacao": "27/08/2026",
       "desde": "27/08/2026",
       "dias_tramitando": 104,
@@ -33329,8 +33314,8 @@
     ]
   },
   "sigilosos_processos": [],
-  "publicado_em": "09/12/2026 19:28",
+  "publicado_em": "09/12/2026 19:29",
   "arquivo_origem": "processos_tramitando_atual.xlsx",
   "consulta_publica": true,
-  "hash_publicacao": "8a834c3ace41e4918835b65217e0aa07d252a5f85fad4a3ef6686be1f4cef184"
+  "hash_publicacao": "bfe1b18dd6d6626394c0d7a87e9dbe559740c6b6b1c1326033ff7f6f7d14bce9"
 }
