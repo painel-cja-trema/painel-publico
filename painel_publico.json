@@ -161,7 +161,7 @@
     {
       "gabinete": "Gab. JA 2",
       "tarefa_atual": "Assinar ato",
-      "quantidade": 8
+      "quantidade": 7
     },
     {
       "gabinete": "Gab. JA 2",
@@ -182,6 +182,11 @@
       "gabinete": "Gab. JA 2",
       "tarefa_atual": "Minutar ato",
       "quantidade": 3
+    },
+    {
+      "gabinete": "Gab. JA 2",
+      "tarefa_atual": "Lançar movimento",
+      "quantidade": 2
     },
     {
       "gabinete": "Gab. JA 2",
@@ -211,11 +216,6 @@
     {
       "gabinete": "Gab. JA 2",
       "tarefa_atual": "Assinar ato; Iniciar Acórdão - Gabinete; Processos retirados de julgamento; Selecionar documentos para acórdão - Gabinete",
-      "quantidade": 1
-    },
-    {
-      "gabinete": "Gab. JA 2",
-      "tarefa_atual": "Lançar movimento",
       "quantidade": 1
     },
     {
@@ -546,8 +546,8 @@
           "TRIAGEM_URGENTE": 0,
           "TRIAGEM_ORDINARIA": 6,
           "MINUTAR_ATO": 0,
-          "ASSINAR_ATO": 9,
-          "LANCAR_MOVIMENTACAO": 1
+          "ASSINAR_ATO": 8,
+          "LANCAR_MOVIMENTACAO": 2
         }
       },
       {
@@ -567,8 +567,8 @@
       "TRIAGEM_URGENTE": 0,
       "TRIAGEM_ORDINARIA": 9,
       "MINUTAR_ATO": 1,
-      "ASSINAR_ATO": 15,
-      "LANCAR_MOVIMENTACAO": 1
+      "ASSINAR_ATO": 14,
+      "LANCAR_MOVIMENTACAO": 2
     },
     "total_acervo": 160
   },
@@ -902,20 +902,6 @@
         "responsavel_processo": ""
       },
       {
-        "processo": "0601932-78.2026.6.10.0000",
-        "gabinete": "Gab. JA 2",
-        "classe": "Rp",
-        "tarefa_atual": "Assinar ato",
-        "autuacao": "03/10/2026",
-        "desde": "13/12/2026",
-        "dias_tramitando": 71,
-        "julgado": false,
-        "data_julgamento": "",
-        "teor": "",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
         "processo": "0601765-61.2026.6.10.0000",
         "gabinete": "Gab. JA 2",
         "classe": "REC no(a) Rp",
@@ -942,6 +928,20 @@
         "julgado": true,
         "data_julgamento": "21/10/2026",
         "teor": "Julgado procedente o pedido em 21/10/2026",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      },
+      {
+        "processo": "0601932-78.2026.6.10.0000",
+        "gabinete": "Gab. JA 2",
+        "classe": "Rp",
+        "tarefa_atual": "Lançar movimento",
+        "autuacao": "03/10/2026",
+        "desde": "13/12/2026",
+        "dias_tramitando": 71,
+        "julgado": false,
+        "data_julgamento": "",
+        "teor": "",
         "segredo_justica": "NÃO",
         "responsavel_processo": ""
       }
@@ -1007,10 +1007,10 @@
         "tarefa": "Assinar ato",
         "contagens": {
           "Gabinete Juiz Auxiliar 1": 6,
-          "Gabinete Juiz Auxiliar 2": 8,
+          "Gabinete Juiz Auxiliar 2": 7,
           "Gabinete Juiz Auxiliar 3": 0
         },
-        "total": 14
+        "total": 13
       },
       {
         "codigo": "visualizar-expediente-dje",
@@ -1113,6 +1113,16 @@
         "total": 2
       },
       {
+        "codigo": "lancar-movimento",
+        "tarefa": "Lançar movimento",
+        "contagens": {
+          "Gabinete Juiz Auxiliar 1": 0,
+          "Gabinete Juiz Auxiliar 2": 2,
+          "Gabinete Juiz Auxiliar 3": 0
+        },
+        "total": 2
+      },
+      {
         "codigo": "revisar-relatorio-voto-e-ementa",
         "tarefa": "Revisar Relatório, Voto e Ementa",
         "contagens": {
@@ -1158,16 +1168,6 @@
         "contagens": {
           "Gabinete Juiz Auxiliar 1": 1,
           "Gabinete Juiz Auxiliar 2": 0,
-          "Gabinete Juiz Auxiliar 3": 0
-        },
-        "total": 1
-      },
-      {
-        "codigo": "lancar-movimento",
-        "tarefa": "Lançar movimento",
-        "contagens": {
-          "Gabinete Juiz Auxiliar 1": 0,
-          "Gabinete Juiz Auxiliar 2": 1,
           "Gabinete Juiz Auxiliar 3": 0
         },
         "total": 1
@@ -2618,20 +2618,6 @@
         "teor": "",
         "segredo_justica": "NÃO",
         "responsavel_processo": ""
-      },
-      {
-        "processo": "0601932-78.2026.6.10.0000",
-        "gabinete": "Gab. JA 2",
-        "classe": "Rp",
-        "tarefa_atual": "Assinar ato",
-        "autuacao": "03/10/2026",
-        "desde": "13/12/2026",
-        "dias_tramitando": 71,
-        "julgado": false,
-        "data_julgamento": "",
-        "teor": "",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
       }
     ],
     "visualizar-expediente-dje": [
@@ -3214,6 +3200,36 @@
         "responsavel_processo": ""
       }
     ],
+    "lancar-movimento": [
+      {
+        "processo": "0601063-18.2026.6.10.0000",
+        "gabinete": "Gab. JA 2",
+        "classe": "CumSen",
+        "tarefa_atual": "Lançar movimento",
+        "autuacao": "01/09/2026",
+        "desde": "13/12/2026",
+        "dias_tramitando": 102,
+        "julgado": true,
+        "data_julgamento": "21/10/2026",
+        "teor": "Julgado procedente o pedido em 21/10/2026",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      },
+      {
+        "processo": "0601932-78.2026.6.10.0000",
+        "gabinete": "Gab. JA 2",
+        "classe": "Rp",
+        "tarefa_atual": "Lançar movimento",
+        "autuacao": "03/10/2026",
+        "desde": "13/12/2026",
+        "dias_tramitando": 71,
+        "julgado": false,
+        "data_julgamento": "",
+        "teor": "",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      }
+    ],
     "revisar-relatorio-voto-e-ementa": [
       {
         "processo": "0601802-88.2026.6.10.0000",
@@ -3304,22 +3320,6 @@
         "julgado": false,
         "data_julgamento": "",
         "teor": "",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      }
-    ],
-    "lancar-movimento": [
-      {
-        "processo": "0601063-18.2026.6.10.0000",
-        "gabinete": "Gab. JA 2",
-        "classe": "CumSen",
-        "tarefa_atual": "Lançar movimento",
-        "autuacao": "01/09/2026",
-        "desde": "13/12/2026",
-        "dias_tramitando": 102,
-        "julgado": true,
-        "data_julgamento": "21/10/2026",
-        "teor": "Julgado procedente o pedido em 21/10/2026",
         "segredo_justica": "NÃO",
         "responsavel_processo": ""
       }
@@ -5093,7 +5093,7 @@
         "processo": "0601932-78.2026.6.10.0000",
         "gabinete": "Gab. JA 2",
         "classe": "Rp",
-        "tarefa_atual": "Assinar ato",
+        "tarefa_atual": "Lançar movimento",
         "autuacao": "03/10/2026",
         "desde": "13/12/2026",
         "dias_tramitando": 71,
@@ -6590,7 +6590,7 @@
       "processo": "0601932-78.2026.6.10.0000",
       "gabinete": "Gab. JA 2",
       "classe": "Rp",
-      "tarefa_atual": "Assinar ato",
+      "tarefa_atual": "Lançar movimento",
       "autuacao": "03/10/2026",
       "desde": "13/12/2026",
       "dias_tramitando": 71,
@@ -8774,7 +8774,7 @@
       "processo": "0601932-78.2026.6.10.0000",
       "gabinete": "Gab. JA 2",
       "classe": "Rp",
-      "tarefa_atual": "Assinar ato",
+      "tarefa_atual": "Lançar movimento",
       "autuacao": "03/10/2026",
       "desde": "13/12/2026",
       "dias_tramitando": 71,
@@ -22474,7 +22474,7 @@
       "processo": "0601932-78.2026.6.10.0000",
       "gabinete": "Gab. JA 2",
       "classe": "Rp",
-      "tarefa_atual": "Assinar ato",
+      "tarefa_atual": "Lançar movimento",
       "autuacao": "03/10/2026",
       "desde": "13/12/2026",
       "dias_tramitando": 71,
@@ -33283,8 +33283,8 @@
     ]
   },
   "sigilosos_processos": [],
-  "publicado_em": "13/12/2026 18:18",
+  "publicado_em": "13/12/2026 18:19",
   "arquivo_origem": "processos_tramitando_atual.xlsx",
   "consulta_publica": true,
-  "hash_publicacao": "56f549781e638ed4607caae39667d66ea6b6745c23fe4a934a913191bb027bb3"
+  "hash_publicacao": "493da373a4a008aa60ca183b757effc4356cad9868000ed639220c0340a6cd92"
 }
