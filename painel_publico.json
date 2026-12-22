@@ -80,12 +80,7 @@
     },
     {
       "gabinete": "Gab. JA 2",
-      "tarefa_atual": "Aguardando julgamento do recurso interno",
-      "quantidade": 1
-    },
-    {
-      "gabinete": "Gab. JA 2",
-      "tarefa_atual": "Analisar Acórdão Assinado - SJD; Analisar Processos; Processo julgado",
+      "tarefa_atual": "Alterar órgão julgador; Analisar Acórdão Assinado - SJD; Processo julgado",
       "quantidade": 1
     },
     {
@@ -101,6 +96,11 @@
     {
       "gabinete": "Gab. JA 2",
       "tarefa_atual": "Analisar Processos",
+      "quantidade": 1
+    },
+    {
+      "gabinete": "Gab. JA 2",
+      "tarefa_atual": "Redistribuir processo",
       "quantidade": 1
     },
     {
@@ -509,16 +509,6 @@
         "total": 4
       },
       {
-        "codigo": "aguardando-julgamento-do-recurso-interno",
-        "tarefa": "Aguardando julgamento do recurso interno",
-        "contagens": {
-          "Gabinete Juiz Auxiliar 1": 0,
-          "Gabinete Juiz Auxiliar 2": 1,
-          "Gabinete Juiz Auxiliar 3": 2
-        },
-        "total": 3
-      },
-      {
         "codigo": "analisar-processos",
         "tarefa": "Analisar Processos",
         "contagens": {
@@ -527,6 +517,16 @@
           "Gabinete Juiz Auxiliar 3": 2
         },
         "total": 3
+      },
+      {
+        "codigo": "aguardando-julgamento-do-recurso-interno",
+        "tarefa": "Aguardando julgamento do recurso interno",
+        "contagens": {
+          "Gabinete Juiz Auxiliar 1": 0,
+          "Gabinete Juiz Auxiliar 2": 0,
+          "Gabinete Juiz Auxiliar 3": 2
+        },
+        "total": 2
       },
       {
         "codigo": "analisar-peticao-avulsa-analisar-peticao-avulsa-analisar-determinacao",
@@ -559,8 +559,8 @@
         "total": 1
       },
       {
-        "codigo": "analisar-acordao-assinado-sjd-analisar-processos-processo-julgado",
-        "tarefa": "Analisar Acórdão Assinado - SJD; Analisar Processos; Processo julgado",
+        "codigo": "alterar-orgao-julgador-analisar-acordao-assinado-sjd-processo-julgado",
+        "tarefa": "Alterar órgão julgador; Analisar Acórdão Assinado - SJD; Processo julgado",
         "contagens": {
           "Gabinete Juiz Auxiliar 1": 0,
           "Gabinete Juiz Auxiliar 2": 1,
@@ -585,6 +585,16 @@
           "Gabinete Juiz Auxiliar 1": 0,
           "Gabinete Juiz Auxiliar 2": 0,
           "Gabinete Juiz Auxiliar 3": 1
+        },
+        "total": 1
+      },
+      {
+        "codigo": "redistribuir-processo",
+        "tarefa": "Redistribuir processo",
+        "contagens": {
+          "Gabinete Juiz Auxiliar 1": 0,
+          "Gabinete Juiz Auxiliar 2": 1,
+          "Gabinete Juiz Auxiliar 3": 0
         },
         "total": 1
       },
@@ -1138,50 +1148,6 @@
         "responsavel_processo": ""
       }
     ],
-    "aguardando-julgamento-do-recurso-interno": [
-      {
-        "processo": "0601847-92.2026.6.10.0000",
-        "gabinete": "Gab. JA 3",
-        "classe": "Rp",
-        "tarefa_atual": "Aguardando julgamento do recurso interno",
-        "autuacao": "28/09/2026",
-        "desde": "17/12/2026",
-        "dias_tramitando": 84,
-        "julgado": true,
-        "data_julgamento": "13/12/2026",
-        "teor": "Julgado procedente em parte do pedido em 13/12/2026",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0601924-04.2026.6.10.0000",
-        "gabinete": "Gab. JA 2",
-        "classe": "Rp",
-        "tarefa_atual": "Aguardando julgamento do recurso interno",
-        "autuacao": "03/10/2026",
-        "desde": "05/12/2026",
-        "dias_tramitando": 80,
-        "julgado": true,
-        "data_julgamento": "01/12/2026",
-        "teor": "Julgado procedente em parte do pedido em 01/12/2026",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0601965-68.2026.6.10.0000",
-        "gabinete": "Gab. JA 3",
-        "classe": "Rp",
-        "tarefa_atual": "Aguardando julgamento do recurso interno",
-        "autuacao": "04/10/2026",
-        "desde": "26/11/2026",
-        "dias_tramitando": 78,
-        "julgado": true,
-        "data_julgamento": "22/11/2026",
-        "teor": "Julgado improcedente o pedido em 22/11/2026",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      }
-    ],
     "analisar-processos": [
       {
         "processo": "0600190-18.2026.6.10.0000",
@@ -1222,6 +1188,36 @@
         "julgado": false,
         "data_julgamento": "",
         "teor": "",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      }
+    ],
+    "aguardando-julgamento-do-recurso-interno": [
+      {
+        "processo": "0601847-92.2026.6.10.0000",
+        "gabinete": "Gab. JA 3",
+        "classe": "Rp",
+        "tarefa_atual": "Aguardando julgamento do recurso interno",
+        "autuacao": "28/09/2026",
+        "desde": "17/12/2026",
+        "dias_tramitando": 84,
+        "julgado": true,
+        "data_julgamento": "13/12/2026",
+        "teor": "Julgado procedente em parte do pedido em 13/12/2026",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      },
+      {
+        "processo": "0601965-68.2026.6.10.0000",
+        "gabinete": "Gab. JA 3",
+        "classe": "Rp",
+        "tarefa_atual": "Aguardando julgamento do recurso interno",
+        "autuacao": "04/10/2026",
+        "desde": "26/11/2026",
+        "dias_tramitando": 78,
+        "julgado": true,
+        "data_julgamento": "22/11/2026",
+        "teor": "Julgado improcedente o pedido em 22/11/2026",
         "segredo_justica": "NÃO",
         "responsavel_processo": ""
       }
@@ -1288,12 +1284,12 @@
         "responsavel_processo": ""
       }
     ],
-    "analisar-acordao-assinado-sjd-analisar-processos-processo-julgado": [
+    "alterar-orgao-julgador-analisar-acordao-assinado-sjd-processo-julgado": [
       {
         "processo": "0601924-04.2026.6.10.0000",
         "gabinete": "Gab. JA 2",
         "classe": "REC no(a) Rp",
-        "tarefa_atual": "Analisar Acórdão Assinado - SJD; Analisar Processos; Processo julgado",
+        "tarefa_atual": "Alterar órgão julgador; Analisar Acórdão Assinado - SJD; Processo julgado",
         "autuacao": "03/12/2026",
         "desde": "03/12/2026",
         "dias_tramitando": 18,
@@ -1332,6 +1328,22 @@
         "julgado": false,
         "data_julgamento": "",
         "teor": "",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      }
+    ],
+    "redistribuir-processo": [
+      {
+        "processo": "0601924-04.2026.6.10.0000",
+        "gabinete": "Gab. JA 2",
+        "classe": "Rp",
+        "tarefa_atual": "Redistribuir processo",
+        "autuacao": "03/10/2026",
+        "desde": "22/12/2026",
+        "dias_tramitando": 80,
+        "julgado": true,
+        "data_julgamento": "01/12/2026",
+        "teor": "Julgado procedente em parte do pedido em 01/12/2026",
         "segredo_justica": "NÃO",
         "responsavel_processo": ""
       }
@@ -1614,9 +1626,9 @@
         "processo": "0601924-04.2026.6.10.0000",
         "gabinete": "Gab. JA 2",
         "classe": "Rp",
-        "tarefa_atual": "Aguardando julgamento do recurso interno",
+        "tarefa_atual": "Redistribuir processo",
         "autuacao": "03/10/2026",
-        "desde": "05/12/2026",
+        "desde": "22/12/2026",
         "dias_tramitando": 80,
         "julgado": true,
         "data_julgamento": "01/12/2026",
@@ -1712,7 +1724,7 @@
         "processo": "0601924-04.2026.6.10.0000",
         "gabinete": "Gab. JA 2",
         "classe": "REC no(a) Rp",
-        "tarefa_atual": "Analisar Acórdão Assinado - SJD; Analisar Processos; Processo julgado",
+        "tarefa_atual": "Alterar órgão julgador; Analisar Acórdão Assinado - SJD; Processo julgado",
         "autuacao": "03/12/2026",
         "desde": "03/12/2026",
         "dias_tramitando": 18,
@@ -3945,9 +3957,9 @@
       "processo": "0601924-04.2026.6.10.0000",
       "gabinete": "Gab. JA 2",
       "classe": "Rp",
-      "tarefa_atual": "Aguardando julgamento do recurso interno",
+      "tarefa_atual": "Redistribuir processo",
       "autuacao": "03/10/2026",
-      "desde": "05/12/2026",
+      "desde": "22/12/2026",
       "dias_tramitando": 80,
       "julgado": true,
       "data_julgamento": "01/12/2026",
@@ -16630,9 +16642,9 @@
       "processo": "0601924-04.2026.6.10.0000",
       "gabinete": "Gab. JA 2",
       "classe": "Rp",
-      "tarefa_atual": "Aguardando julgamento do recurso interno",
+      "tarefa_atual": "Redistribuir processo",
       "autuacao": "03/10/2026",
-      "desde": "05/12/2026",
+      "desde": "22/12/2026",
       "dias_tramitando": 80,
       "julgado": true,
       "data_julgamento": "01/12/2026",
@@ -21435,7 +21447,7 @@
       "processo": "0601924-04.2026.6.10.0000",
       "gabinete": "Gab. JA 2",
       "classe": "REC no(a) Rp",
-      "tarefa_atual": "Analisar Acórdão Assinado - SJD; Analisar Processos; Processo julgado",
+      "tarefa_atual": "Alterar órgão julgador; Analisar Acórdão Assinado - SJD; Processo julgado",
       "autuacao": "03/12/2026",
       "desde": "03/12/2026",
       "dias_tramitando": 18,
@@ -23955,7 +23967,7 @@
       "processo": "0601924-04.2026.6.10.0000",
       "gabinete": "Gab. JA 2",
       "classe": "REC no(a) Rp",
-      "tarefa_atual": "Analisar Acórdão Assinado - SJD; Analisar Processos; Processo julgado",
+      "tarefa_atual": "Alterar órgão julgador; Analisar Acórdão Assinado - SJD; Processo julgado",
       "autuacao": "03/12/2026",
       "desde": "03/12/2026",
       "dias_tramitando": 18,
@@ -27691,9 +27703,9 @@
       "processo": "0601924-04.2026.6.10.0000",
       "gabinete": "Gab. JA 2",
       "classe": "Rp",
-      "tarefa_atual": "Aguardando julgamento do recurso interno",
+      "tarefa_atual": "Redistribuir processo",
       "autuacao": "03/10/2026",
-      "desde": "05/12/2026",
+      "desde": "22/12/2026",
       "dias_tramitando": 80,
       "julgado": true,
       "data_julgamento": "01/12/2026",
@@ -27804,8 +27816,8 @@
     ]
   },
   "sigilosos_processos": [],
-  "publicado_em": "22/12/2026 12:39",
+  "publicado_em": "22/12/2026 12:40",
   "arquivo_origem": "processos_tramitando_atual.xlsx",
   "consulta_publica": true,
-  "hash_publicacao": "9401613b12cc788d04e9c691ee1d1679970b7194307523cbbe6c87a80a63bb6d"
+  "hash_publicacao": "8b2d73ed866348dac24b7f24b6479b84580fd947a66b4e9cbb684b80027b6fc0"
 }
