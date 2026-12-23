@@ -100,17 +100,17 @@
     },
     {
       "gabinete": "Gab. JA 3",
-      "tarefa_atual": "Processo com prazo em curso",
-      "quantidade": 3
-    },
-    {
-      "gabinete": "Gab. JA 3",
       "tarefa_atual": "Aguardando julgamento do recurso interno",
       "quantidade": 2
     },
     {
       "gabinete": "Gab. JA 3",
       "tarefa_atual": "Analisar Processos",
+      "quantidade": 2
+    },
+    {
+      "gabinete": "Gab. JA 3",
+      "tarefa_atual": "Processo com prazo em curso",
       "quantidade": 2
     },
     {
@@ -131,6 +131,11 @@
     {
       "gabinete": "Gab. JA 3",
       "tarefa_atual": "Atualizar dados do processo",
+      "quantidade": 1
+    },
+    {
+      "gabinete": "Gab. JA 3",
+      "tarefa_atual": "Redistribuir processo",
       "quantidade": 1
     },
     {
@@ -255,7 +260,7 @@
       "processo": "0600075-37.2026.6.10.0019",
       "gabinete": "Gab. JA 3",
       "classe": "CumSen",
-      "tarefa_atual": "Processo com prazo em curso",
+      "tarefa_atual": "Redistribuir processo",
       "dias_tramitando": 103,
       "segredo_justica": "NÃO"
     },
@@ -479,18 +484,18 @@
         "total": 3
       },
       {
-        "codigo": "processo-com-prazo-em-curso",
-        "tarefa": "Processo com prazo em curso",
+        "codigo": "aguardando-julgamento-do-recurso-interno",
+        "tarefa": "Aguardando julgamento do recurso interno",
         "contagens": {
           "Gabinete Juiz Auxiliar 1": 0,
           "Gabinete Juiz Auxiliar 2": 0,
-          "Gabinete Juiz Auxiliar 3": 3
+          "Gabinete Juiz Auxiliar 3": 2
         },
-        "total": 3
+        "total": 2
       },
       {
-        "codigo": "aguardando-julgamento-do-recurso-interno",
-        "tarefa": "Aguardando julgamento do recurso interno",
+        "codigo": "processo-com-prazo-em-curso",
+        "tarefa": "Processo com prazo em curso",
         "contagens": {
           "Gabinete Juiz Auxiliar 1": 0,
           "Gabinete Juiz Auxiliar 2": 0,
@@ -531,6 +536,16 @@
       {
         "codigo": "atualizar-dados-do-processo",
         "tarefa": "Atualizar dados do processo",
+        "contagens": {
+          "Gabinete Juiz Auxiliar 1": 0,
+          "Gabinete Juiz Auxiliar 2": 0,
+          "Gabinete Juiz Auxiliar 3": 1
+        },
+        "total": 1
+      },
+      {
+        "codigo": "redistribuir-processo",
+        "tarefa": "Redistribuir processo",
         "contagens": {
           "Gabinete Juiz Auxiliar 1": 0,
           "Gabinete Juiz Auxiliar 2": 0,
@@ -850,50 +865,6 @@
         "responsavel_processo": ""
       }
     ],
-    "processo-com-prazo-em-curso": [
-      {
-        "processo": "0600075-37.2026.6.10.0019",
-        "gabinete": "Gab. JA 3",
-        "classe": "CumSen",
-        "tarefa_atual": "Processo com prazo em curso",
-        "autuacao": "10/09/2026",
-        "desde": "18/11/2026",
-        "dias_tramitando": 103,
-        "julgado": true,
-        "data_julgamento": "13/09/2026",
-        "teor": "Julgado procedente em parte do pedido em 13/09/2026",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0601760-39.2026.6.10.0000",
-        "gabinete": "Gab. JA 3",
-        "classe": "RepEsp",
-        "tarefa_atual": "Processo com prazo em curso",
-        "autuacao": "19/09/2026",
-        "desde": "14/12/2026",
-        "dias_tramitando": 95,
-        "julgado": false,
-        "data_julgamento": "",
-        "teor": "",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0601990-81.2026.6.10.0000",
-        "gabinete": "Gab. JA 3",
-        "classe": "CumSen",
-        "tarefa_atual": "Processo com prazo em curso",
-        "autuacao": "04/10/2026",
-        "desde": "03/12/2026",
-        "dias_tramitando": 79,
-        "julgado": true,
-        "data_julgamento": "21/10/2026",
-        "teor": "Julgado procedente em parte do pedido em 21/10/2026",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      }
-    ],
     "aguardando-julgamento-do-recurso-interno": [
       {
         "processo": "0601847-92.2026.6.10.0000",
@@ -920,6 +891,36 @@
         "julgado": true,
         "data_julgamento": "22/11/2026",
         "teor": "Julgado improcedente o pedido em 22/11/2026",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      }
+    ],
+    "processo-com-prazo-em-curso": [
+      {
+        "processo": "0601760-39.2026.6.10.0000",
+        "gabinete": "Gab. JA 3",
+        "classe": "RepEsp",
+        "tarefa_atual": "Processo com prazo em curso",
+        "autuacao": "19/09/2026",
+        "desde": "14/12/2026",
+        "dias_tramitando": 95,
+        "julgado": false,
+        "data_julgamento": "",
+        "teor": "",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      },
+      {
+        "processo": "0601990-81.2026.6.10.0000",
+        "gabinete": "Gab. JA 3",
+        "classe": "CumSen",
+        "tarefa_atual": "Processo com prazo em curso",
+        "autuacao": "04/10/2026",
+        "desde": "03/12/2026",
+        "dias_tramitando": 79,
+        "julgado": true,
+        "data_julgamento": "21/10/2026",
+        "teor": "Julgado procedente em parte do pedido em 21/10/2026",
         "segredo_justica": "NÃO",
         "responsavel_processo": ""
       }
@@ -984,6 +985,22 @@
         "julgado": false,
         "data_julgamento": "",
         "teor": "",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      }
+    ],
+    "redistribuir-processo": [
+      {
+        "processo": "0600075-37.2026.6.10.0019",
+        "gabinete": "Gab. JA 3",
+        "classe": "CumSen",
+        "tarefa_atual": "Redistribuir processo",
+        "autuacao": "10/09/2026",
+        "desde": "23/12/2026",
+        "dias_tramitando": 103,
+        "julgado": true,
+        "data_julgamento": "13/09/2026",
+        "teor": "Julgado procedente em parte do pedido em 13/09/2026",
         "segredo_justica": "NÃO",
         "responsavel_processo": ""
       }
@@ -1226,9 +1243,9 @@
         "processo": "0600075-37.2026.6.10.0019",
         "gabinete": "Gab. JA 3",
         "classe": "CumSen",
-        "tarefa_atual": "Processo com prazo em curso",
+        "tarefa_atual": "Redistribuir processo",
         "autuacao": "10/09/2026",
-        "desde": "18/11/2026",
+        "desde": "23/12/2026",
         "dias_tramitando": 103,
         "julgado": true,
         "data_julgamento": "13/09/2026",
@@ -2653,9 +2670,9 @@
       "processo": "0600075-37.2026.6.10.0019",
       "gabinete": "Gab. JA 3",
       "classe": "CumSen",
-      "tarefa_atual": "Processo com prazo em curso",
+      "tarefa_atual": "Redistribuir processo",
       "autuacao": "10/09/2026",
-      "desde": "18/11/2026",
+      "desde": "23/12/2026",
       "dias_tramitando": 103,
       "julgado": true,
       "data_julgamento": "13/09/2026",
@@ -15072,9 +15089,9 @@
       "processo": "0600075-37.2026.6.10.0019",
       "gabinete": "Gab. JA 3",
       "classe": "CumSen",
-      "tarefa_atual": "Processo com prazo em curso",
+      "tarefa_atual": "Redistribuir processo",
       "autuacao": "10/09/2026",
-      "desde": "18/11/2026",
+      "desde": "23/12/2026",
       "dias_tramitando": 103,
       "julgado": true,
       "data_julgamento": "13/09/2026",
@@ -26243,9 +26260,9 @@
       "processo": "0600075-37.2026.6.10.0019",
       "gabinete": "Gab. JA 3",
       "classe": "CumSen",
-      "tarefa_atual": "Processo com prazo em curso",
+      "tarefa_atual": "Redistribuir processo",
       "autuacao": "10/09/2026",
-      "desde": "18/11/2026",
+      "desde": "23/12/2026",
       "dias_tramitando": 103,
       "julgado": true,
       "data_julgamento": "13/09/2026",
@@ -26510,8 +26527,8 @@
     ]
   },
   "sigilosos_processos": [],
-  "publicado_em": "23/12/2026 10:05",
+  "publicado_em": "23/12/2026 10:07",
   "arquivo_origem": "processos_tramitando_atual.xlsx",
   "consulta_publica": true,
-  "hash_publicacao": "3f9d511e1bf26dc7d62ebf505f7f108d0821b4514d3c4358f68e373143f8d7cc"
+  "hash_publicacao": "d854fef8ab1757e304834b191f8252b1af363e41f9151cf045ec405a4c0b2ca1"
 }
