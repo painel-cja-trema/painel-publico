@@ -29,7 +29,7 @@
       "juiz": "Dra. Manuella Ribeiro",
       "distribuidor": "Eduardo Daniel Pereira Neto",
       "quantidade": 5,
-      "media_dias": 106.0,
+      "media_dias": 106.2,
       "maior_tempo": 152,
       "urgentes": 0,
       "minutar": 0,
@@ -110,11 +110,6 @@
     },
     {
       "gabinete": "Gab. JA 3",
-      "tarefa_atual": "Processo com prazo em curso",
-      "quantidade": 2
-    },
-    {
-      "gabinete": "Gab. JA 3",
       "tarefa_atual": "Aguardando providências",
       "quantidade": 1
     },
@@ -131,6 +126,16 @@
     {
       "gabinete": "Gab. JA 3",
       "tarefa_atual": "Atualizar dados do processo",
+      "quantidade": 1
+    },
+    {
+      "gabinete": "Gab. JA 3",
+      "tarefa_atual": "Processo com prazo em curso",
+      "quantidade": 1
+    },
+    {
+      "gabinete": "Gab. JA 3",
+      "tarefa_atual": "Redistribuir processo",
       "quantidade": 1
     },
     {
@@ -484,16 +489,6 @@
         "total": 2
       },
       {
-        "codigo": "processo-com-prazo-em-curso",
-        "tarefa": "Processo com prazo em curso",
-        "contagens": {
-          "Gabinete Juiz Auxiliar 1": 0,
-          "Gabinete Juiz Auxiliar 2": 0,
-          "Gabinete Juiz Auxiliar 3": 2
-        },
-        "total": 2
-      },
-      {
         "codigo": "aguardando-providencias",
         "tarefa": "Aguardando providências",
         "contagens": {
@@ -526,6 +521,26 @@
       {
         "codigo": "atualizar-dados-do-processo",
         "tarefa": "Atualizar dados do processo",
+        "contagens": {
+          "Gabinete Juiz Auxiliar 1": 0,
+          "Gabinete Juiz Auxiliar 2": 0,
+          "Gabinete Juiz Auxiliar 3": 1
+        },
+        "total": 1
+      },
+      {
+        "codigo": "processo-com-prazo-em-curso",
+        "tarefa": "Processo com prazo em curso",
+        "contagens": {
+          "Gabinete Juiz Auxiliar 1": 0,
+          "Gabinete Juiz Auxiliar 2": 0,
+          "Gabinete Juiz Auxiliar 3": 1
+        },
+        "total": 1
+      },
+      {
+        "codigo": "redistribuir-processo",
+        "tarefa": "Redistribuir processo",
         "contagens": {
           "Gabinete Juiz Auxiliar 1": 0,
           "Gabinete Juiz Auxiliar 2": 0,
@@ -691,6 +706,20 @@
         "responsavel_processo": ""
       },
       {
+        "processo": "0600023-71.2026.6.10.0009",
+        "gabinete": "Gab. JA 2",
+        "classe": "Rp",
+        "tarefa_atual": "Revisar ato",
+        "autuacao": "02/10/2026",
+        "desde": "23/12/2026",
+        "dias_tramitando": 82,
+        "julgado": true,
+        "data_julgamento": "08/11/2026",
+        "teor": "Julgado procedente o pedido em 08/11/2026",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      },
+      {
         "processo": "0601896-36.2026.6.10.0000",
         "gabinete": "Gab. JA 3",
         "classe": "Rp",
@@ -701,20 +730,6 @@
         "julgado": true,
         "data_julgamento": "27/10/2026",
         "teor": "Não conhecido o recurso de IRACEMA CRISTINA VALE LIMA em 27/10/2026",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0600023-71.2026.6.10.0009",
-        "gabinete": "Gab. JA 2",
-        "classe": "Rp",
-        "tarefa_atual": "Revisar ato",
-        "autuacao": "02/10/2026",
-        "desde": "23/12/2026",
-        "dias_tramitando": 81,
-        "julgado": true,
-        "data_julgamento": "08/11/2026",
-        "teor": "Julgado procedente o pedido em 08/11/2026",
         "segredo_justica": "NÃO",
         "responsavel_processo": ""
       },
@@ -851,36 +866,6 @@
         "responsavel_processo": ""
       }
     ],
-    "processo-com-prazo-em-curso": [
-      {
-        "processo": "0601760-39.2026.6.10.0000",
-        "gabinete": "Gab. JA 3",
-        "classe": "RepEsp",
-        "tarefa_atual": "Processo com prazo em curso",
-        "autuacao": "19/09/2026",
-        "desde": "14/12/2026",
-        "dias_tramitando": 95,
-        "julgado": false,
-        "data_julgamento": "",
-        "teor": "",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      },
-      {
-        "processo": "0601990-81.2026.6.10.0000",
-        "gabinete": "Gab. JA 3",
-        "classe": "CumSen",
-        "tarefa_atual": "Processo com prazo em curso",
-        "autuacao": "04/10/2026",
-        "desde": "03/12/2026",
-        "dias_tramitando": 79,
-        "julgado": true,
-        "data_julgamento": "21/10/2026",
-        "teor": "Julgado procedente em parte do pedido em 21/10/2026",
-        "segredo_justica": "NÃO",
-        "responsavel_processo": ""
-      }
-    ],
     "aguardando-providencias": [
       {
         "processo": "0601914-57.2026.6.10.0000",
@@ -941,6 +926,38 @@
         "julgado": false,
         "data_julgamento": "",
         "teor": "",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      }
+    ],
+    "processo-com-prazo-em-curso": [
+      {
+        "processo": "0601760-39.2026.6.10.0000",
+        "gabinete": "Gab. JA 3",
+        "classe": "RepEsp",
+        "tarefa_atual": "Processo com prazo em curso",
+        "autuacao": "19/09/2026",
+        "desde": "14/12/2026",
+        "dias_tramitando": 95,
+        "julgado": false,
+        "data_julgamento": "",
+        "teor": "",
+        "segredo_justica": "NÃO",
+        "responsavel_processo": ""
+      }
+    ],
+    "redistribuir-processo": [
+      {
+        "processo": "0601990-81.2026.6.10.0000",
+        "gabinete": "Gab. JA 3",
+        "classe": "CumSen",
+        "tarefa_atual": "Redistribuir processo",
+        "autuacao": "04/10/2026",
+        "desde": "23/12/2026",
+        "dias_tramitando": 79,
+        "julgado": true,
+        "data_julgamento": "21/10/2026",
+        "teor": "Julgado procedente em parte do pedido em 21/10/2026",
         "segredo_justica": "NÃO",
         "responsavel_processo": ""
       }
@@ -1042,7 +1059,7 @@
         "tarefa_atual": "Revisar ato",
         "autuacao": "02/10/2026",
         "desde": "23/12/2026",
-        "dias_tramitando": 81,
+        "dias_tramitando": 82,
         "julgado": true,
         "data_julgamento": "08/11/2026",
         "teor": "Julgado procedente o pedido em 08/11/2026",
@@ -1405,9 +1422,9 @@
         "processo": "0601990-81.2026.6.10.0000",
         "gabinete": "Gab. JA 3",
         "classe": "CumSen",
-        "tarefa_atual": "Processo com prazo em curso",
+        "tarefa_atual": "Redistribuir processo",
         "autuacao": "04/10/2026",
-        "desde": "03/12/2026",
+        "desde": "23/12/2026",
         "dias_tramitando": 79,
         "julgado": true,
         "data_julgamento": "21/10/2026",
@@ -1520,7 +1537,7 @@
       "classe": "Rp",
       "teor": "Julgado procedente o pedido em 08/11/2026",
       "data_julgamento": "08/11/2026",
-      "dias_tramitando": 81
+      "dias_tramitando": 82
     },
     {
       "processo": "0601835-78.2026.6.10.0000",
@@ -2668,6 +2685,20 @@
       "responsavel_processo": ""
     },
     {
+      "processo": "0600023-71.2026.6.10.0009",
+      "gabinete": "Gab. JA 2",
+      "classe": "Rp",
+      "tarefa_atual": "Revisar ato",
+      "autuacao": "02/10/2026",
+      "desde": "23/12/2026",
+      "dias_tramitando": 82,
+      "julgado": true,
+      "data_julgamento": "08/11/2026",
+      "teor": "Julgado procedente o pedido em 08/11/2026",
+      "segredo_justica": "NÃO",
+      "responsavel_processo": ""
+    },
+    {
       "processo": "0601881-67.2026.6.10.0000",
       "gabinete": "Gab. JA 3",
       "classe": "Rp",
@@ -2720,20 +2751,6 @@
       "julgado": true,
       "data_julgamento": "27/10/2026",
       "teor": "Não conhecido o recurso de IRACEMA CRISTINA VALE LIMA em 27/10/2026",
-      "segredo_justica": "NÃO",
-      "responsavel_processo": ""
-    },
-    {
-      "processo": "0600023-71.2026.6.10.0009",
-      "gabinete": "Gab. JA 2",
-      "classe": "Rp",
-      "tarefa_atual": "Revisar ato",
-      "autuacao": "02/10/2026",
-      "desde": "23/12/2026",
-      "dias_tramitando": 81,
-      "julgado": true,
-      "data_julgamento": "08/11/2026",
-      "teor": "Julgado procedente o pedido em 08/11/2026",
       "segredo_justica": "NÃO",
       "responsavel_processo": ""
     },
@@ -2811,9 +2828,9 @@
       "processo": "0601990-81.2026.6.10.0000",
       "gabinete": "Gab. JA 3",
       "classe": "CumSen",
-      "tarefa_atual": "Processo com prazo em curso",
+      "tarefa_atual": "Redistribuir processo",
       "autuacao": "04/10/2026",
-      "desde": "03/12/2026",
+      "desde": "23/12/2026",
       "dias_tramitando": 79,
       "julgado": true,
       "data_julgamento": "21/10/2026",
@@ -15031,6 +15048,20 @@
       "responsavel_processo": ""
     },
     {
+      "processo": "0600023-71.2026.6.10.0009",
+      "gabinete": "Gab. JA 2",
+      "classe": "Rp",
+      "tarefa_atual": "Revisar ato",
+      "autuacao": "02/10/2026",
+      "desde": "23/12/2026",
+      "dias_tramitando": 82,
+      "julgado": true,
+      "data_julgamento": "08/11/2026",
+      "teor": "Julgado procedente o pedido em 08/11/2026",
+      "segredo_justica": "NÃO",
+      "responsavel_processo": ""
+    },
+    {
       "processo": "0601881-67.2026.6.10.0000",
       "gabinete": "Gab. JA 3",
       "classe": "Rp",
@@ -15083,20 +15114,6 @@
       "julgado": true,
       "data_julgamento": "27/10/2026",
       "teor": "Não conhecido o recurso de IRACEMA CRISTINA VALE LIMA em 27/10/2026",
-      "segredo_justica": "NÃO",
-      "responsavel_processo": ""
-    },
-    {
-      "processo": "0600023-71.2026.6.10.0009",
-      "gabinete": "Gab. JA 2",
-      "classe": "Rp",
-      "tarefa_atual": "Revisar ato",
-      "autuacao": "02/10/2026",
-      "desde": "23/12/2026",
-      "dias_tramitando": 81,
-      "julgado": true,
-      "data_julgamento": "08/11/2026",
-      "teor": "Julgado procedente o pedido em 08/11/2026",
       "segredo_justica": "NÃO",
       "responsavel_processo": ""
     },
@@ -15174,9 +15191,9 @@
       "processo": "0601990-81.2026.6.10.0000",
       "gabinete": "Gab. JA 3",
       "classe": "CumSen",
-      "tarefa_atual": "Processo com prazo em curso",
+      "tarefa_atual": "Redistribuir processo",
       "autuacao": "04/10/2026",
-      "desde": "03/12/2026",
+      "desde": "23/12/2026",
       "dias_tramitando": 79,
       "julgado": true,
       "data_julgamento": "21/10/2026",
@@ -26166,6 +26183,20 @@
       "responsavel_processo": ""
     },
     {
+      "processo": "0600023-71.2026.6.10.0009",
+      "gabinete": "Gab. JA 2",
+      "classe": "Rp",
+      "tarefa_atual": "Revisar ato",
+      "autuacao": "02/10/2026",
+      "desde": "23/12/2026",
+      "dias_tramitando": 82,
+      "julgado": true,
+      "data_julgamento": "08/11/2026",
+      "teor": "Julgado procedente o pedido em 08/11/2026",
+      "segredo_justica": "NÃO",
+      "responsavel_processo": ""
+    },
+    {
       "processo": "0601893-81.2026.6.10.0000",
       "gabinete": "Gab. JA 3",
       "classe": "Rp",
@@ -26208,20 +26239,6 @@
       "responsavel_processo": ""
     },
     {
-      "processo": "0600023-71.2026.6.10.0009",
-      "gabinete": "Gab. JA 2",
-      "classe": "Rp",
-      "tarefa_atual": "Revisar ato",
-      "autuacao": "02/10/2026",
-      "desde": "23/12/2026",
-      "dias_tramitando": 81,
-      "julgado": true,
-      "data_julgamento": "08/11/2026",
-      "teor": "Julgado procedente o pedido em 08/11/2026",
-      "segredo_justica": "NÃO",
-      "responsavel_processo": ""
-    },
-    {
       "processo": "0601938-85.2026.6.10.0000",
       "gabinete": "Gab. JA 3",
       "classe": "Rp",
@@ -26253,9 +26270,9 @@
       "processo": "0601990-81.2026.6.10.0000",
       "gabinete": "Gab. JA 3",
       "classe": "CumSen",
-      "tarefa_atual": "Processo com prazo em curso",
+      "tarefa_atual": "Redistribuir processo",
       "autuacao": "04/10/2026",
-      "desde": "03/12/2026",
+      "desde": "23/12/2026",
       "dias_tramitando": 79,
       "julgado": true,
       "data_julgamento": "21/10/2026",
@@ -26310,8 +26327,8 @@
     ]
   },
   "sigilosos_processos": [],
-  "publicado_em": "23/12/2026 10:10",
+  "publicado_em": "23/12/2026 10:14",
   "arquivo_origem": "processos_tramitando_atual.xlsx",
   "consulta_publica": true,
-  "hash_publicacao": "b1a5c3f377a05cffabd305fa97f6f552bf2c19da77df83b8f306c9f07be79bf6"
+  "hash_publicacao": "a9ef5a5dd507d76340753ecc9b3aee4596807a248d5b1972f1c155c726dc19f5"
 }
